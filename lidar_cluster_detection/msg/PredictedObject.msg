@@ -1,0 +1,9 @@
+# A predicted object
+
+unique_identifier_msgs/UUID object_id
+float32 existence_probability
+ObjectClassification[] classification
+geometry_msgs/PoseWithCovariance kinematics_pose_with_covariance
+geometry_msgs/TwistWithCovariance kinematics_twist_with_covariance
+PredictedPath[] kinematics_predicted_paths
+Shape shape

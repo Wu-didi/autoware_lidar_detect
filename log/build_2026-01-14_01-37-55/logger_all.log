@@ -1,0 +1,147 @@
+[0.171s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.171s] DEBUG:colcon:Parsed command line arguments: Namespace(allow_overriding=[], ament_cmake_args=None, base_paths=['.'], build_base='build', catkin_cmake_args=None, catkin_skip_building_tests=False, cmake_args=None, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, cmake_target=None, cmake_target_skip_unavailable=False, continue_on_error=False, event_handlers=None, executor='parallel', ignore_user_meta=False, install_base='install', log_base=None, log_level=None, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7ff78e7dc520>>, merge_install=False, metas=['./colcon.meta'], packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_end=None, packages_ignore=None, packages_ignore_regex=None, packages_select=None, packages_select_build_failed=False, packages_select_by_dep=None, packages_select_regex=None, packages_select_test_failures=False, packages_skip=None, packages_skip_build_finished=False, packages_skip_by_dep=None, packages_skip_regex=None, packages_skip_test_passed=False, packages_skip_up_to=None, packages_start=None, packages_up_to=None, packages_up_to_regex=None, parallel_workers=12, paths=None, symlink_install=False, test_result_base=None, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7ff78e7dc520>, verb_name='build', verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7ff78e7e8220>)
+[0.287s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.288s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.288s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.288s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.288s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.288s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.288s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/wudi/autoware_lidar_detect'
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(lidar_cluster_detection) by extensions ['ignore', 'ignore_ament_install']
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(lidar_cluster_detection) by extension 'ignore'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(lidar_cluster_detection) by extension 'ignore_ament_install'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(lidar_cluster_detection) by extensions ['colcon_pkg']
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(lidar_cluster_detection) by extension 'colcon_pkg'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(lidar_cluster_detection) by extensions ['colcon_meta']
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(lidar_cluster_detection) by extension 'colcon_meta'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(lidar_cluster_detection) by extensions ['ros']
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(lidar_cluster_detection) by extension 'ros'
+[0.299s] DEBUG:colcon.colcon_core.package_identification:Package 'lidar_cluster_detection' with type 'ros.ament_cmake' and name 'lidar_cluster_detection'
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.299s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.299s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.299s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.299s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.299s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.318s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.318s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.319s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.319s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.320s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 0 installed packages in /home/wudi/autoware_lidar_detect/install
+[0.320s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 281 installed packages in /opt/ros/galactic
+[0.321s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'lidar_cluster_detection' build argument 'cmake_args' from command line to 'None'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'lidar_cluster_detection' build argument 'cmake_target' from command line to 'None'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'lidar_cluster_detection' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'lidar_cluster_detection' build argument 'cmake_clean_cache' from command line to 'False'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'lidar_cluster_detection' build argument 'cmake_clean_first' from command line to 'False'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'lidar_cluster_detection' build argument 'cmake_force_configure' from command line to 'False'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'lidar_cluster_detection' build argument 'ament_cmake_args' from command line to 'None'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'lidar_cluster_detection' build argument 'catkin_cmake_args' from command line to 'None'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'lidar_cluster_detection' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.378s] DEBUG:colcon.colcon_core.verb:Building package 'lidar_cluster_detection' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection', 'merge_install': False, 'path': '/home/wudi/autoware_lidar_detect/lidar_cluster_detection', 'symlink_install': False, 'test_result_base': None}
+[0.378s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.379s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.379s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/wudi/autoware_lidar_detect/lidar_cluster_detection' with build type 'ament_cmake'
+[0.379s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/wudi/autoware_lidar_detect/lidar_cluster_detection'
+[0.382s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.382s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.382s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.390s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection': ANTHROPIC_BASE_URL=https://pmpjfbhq.cn-nb1.rainapp.top CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/galactic /usr/bin/cmake /home/wudi/autoware_lidar_detect/lidar_cluster_detection -DCMAKE_INSTALL_PREFIX=/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection
+[3.392s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection' returned '0': ANTHROPIC_BASE_URL=https://pmpjfbhq.cn-nb1.rainapp.top CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/galactic /usr/bin/cmake /home/wudi/autoware_lidar_detect/lidar_cluster_detection -DCMAKE_INSTALL_PREFIX=/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection
+[3.395s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection': ANTHROPIC_BASE_URL=https://pmpjfbhq.cn-nb1.rainapp.top CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/galactic /usr/bin/cmake --build /home/wudi/autoware_lidar_detect/build/lidar_cluster_detection -- -j12 -l12
+[46.112s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection' returned '0': ANTHROPIC_BASE_URL=https://pmpjfbhq.cn-nb1.rainapp.top CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/galactic /usr/bin/cmake --build /home/wudi/autoware_lidar_detect/build/lidar_cluster_detection -- -j12 -l12
+[46.121s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection': ANTHROPIC_BASE_URL=https://pmpjfbhq.cn-nb1.rainapp.top CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/galactic /usr/bin/cmake --install /home/wudi/autoware_lidar_detect/build/lidar_cluster_detection
+[46.187s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(lidar_cluster_detection)
+[46.187s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection' returned '0': ANTHROPIC_BASE_URL=https://pmpjfbhq.cn-nb1.rainapp.top CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/galactic /usr/bin/cmake --install /home/wudi/autoware_lidar_detect/build/lidar_cluster_detection
+[46.190s] Level 1:colcon.colcon_core.environment:checking '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection' for CMake module files
+[46.190s] Level 1:colcon.colcon_core.environment:checking '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection' for CMake config files
+[46.190s] Level 1:colcon.colcon_core.shell:create_environment_hook('lidar_cluster_detection', 'cmake_prefix_path')
+[46.191s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/hook/cmake_prefix_path.ps1'
+[46.191s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/hook/cmake_prefix_path.dsv'
+[46.192s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/hook/cmake_prefix_path.sh'
+[46.192s] Level 1:colcon.colcon_core.environment:checking '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib'
+[46.192s] Level 1:colcon.colcon_core.shell:create_environment_hook('lidar_cluster_detection', 'ld_library_path_lib')
+[46.192s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/hook/ld_library_path_lib.ps1'
+[46.193s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/hook/ld_library_path_lib.dsv'
+[46.193s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/hook/ld_library_path_lib.sh'
+[46.193s] Level 1:colcon.colcon_core.environment:checking '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/bin'
+[46.193s] Level 1:colcon.colcon_core.environment:checking '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/pkgconfig/lidar_cluster_detection.pc'
+[46.193s] Level 1:colcon.colcon_core.environment:checking '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages'
+[46.193s] Level 1:colcon.colcon_core.shell:create_environment_hook('lidar_cluster_detection', 'pythonpath')
+[46.193s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/hook/pythonpath.ps1'
+[46.193s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/hook/pythonpath.dsv'
+[46.194s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/hook/pythonpath.sh'
+[46.194s] Level 1:colcon.colcon_core.environment:checking '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/bin'
+[46.194s] INFO:colcon.colcon_core.shell:Creating package script '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/package.ps1'
+[46.195s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/package.dsv'
+[46.195s] INFO:colcon.colcon_core.shell:Creating package script '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/package.sh'
+[46.195s] INFO:colcon.colcon_core.shell:Creating package script '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/package.bash'
+[46.196s] INFO:colcon.colcon_core.shell:Creating package script '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/package.zsh'
+[46.196s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/colcon-core/packages/lidar_cluster_detection)
+[46.197s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(lidar_cluster_detection)
+[46.197s] Level 1:colcon.colcon_core.environment:checking '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection' for CMake module files
+[46.197s] Level 1:colcon.colcon_core.environment:checking '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection' for CMake config files
+[46.197s] Level 1:colcon.colcon_core.shell:create_environment_hook('lidar_cluster_detection', 'cmake_prefix_path')
+[46.198s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/hook/cmake_prefix_path.ps1'
+[46.198s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/hook/cmake_prefix_path.dsv'
+[46.198s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/hook/cmake_prefix_path.sh'
+[46.198s] Level 1:colcon.colcon_core.environment:checking '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib'
+[46.198s] Level 1:colcon.colcon_core.shell:create_environment_hook('lidar_cluster_detection', 'ld_library_path_lib')
+[46.198s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/hook/ld_library_path_lib.ps1'
+[46.199s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/hook/ld_library_path_lib.dsv'
+[46.199s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/hook/ld_library_path_lib.sh'
+[46.199s] Level 1:colcon.colcon_core.environment:checking '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/bin'
+[46.199s] Level 1:colcon.colcon_core.environment:checking '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/pkgconfig/lidar_cluster_detection.pc'
+[46.199s] Level 1:colcon.colcon_core.environment:checking '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages'
+[46.199s] Level 1:colcon.colcon_core.shell:create_environment_hook('lidar_cluster_detection', 'pythonpath')
+[46.199s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/hook/pythonpath.ps1'
+[46.200s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/hook/pythonpath.dsv'
+[46.200s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/hook/pythonpath.sh'
+[46.200s] Level 1:colcon.colcon_core.environment:checking '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/bin'
+[46.200s] INFO:colcon.colcon_core.shell:Creating package script '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/package.ps1'
+[46.201s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/package.dsv'
+[46.201s] INFO:colcon.colcon_core.shell:Creating package script '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/package.sh'
+[46.201s] INFO:colcon.colcon_core.shell:Creating package script '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/package.bash'
+[46.201s] INFO:colcon.colcon_core.shell:Creating package script '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/package.zsh'
+[46.202s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/colcon-core/packages/lidar_cluster_detection)
+[46.202s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[46.202s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[46.202s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[46.202s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[46.207s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[46.207s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[46.207s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[46.216s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[46.217s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/wudi/autoware_lidar_detect/install/local_setup.ps1'
+[46.218s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/wudi/autoware_lidar_detect/install/_local_setup_util_ps1.py'
+[46.218s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/wudi/autoware_lidar_detect/install/setup.ps1'
+[46.219s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/wudi/autoware_lidar_detect/install/local_setup.sh'
+[46.220s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/wudi/autoware_lidar_detect/install/_local_setup_util_sh.py'
+[46.220s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/wudi/autoware_lidar_detect/install/setup.sh'
+[46.221s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/wudi/autoware_lidar_detect/install/local_setup.bash'
+[46.221s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/wudi/autoware_lidar_detect/install/setup.bash'
+[46.222s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/wudi/autoware_lidar_detect/install/local_setup.zsh'
+[46.222s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/wudi/autoware_lidar_detect/install/setup.zsh'

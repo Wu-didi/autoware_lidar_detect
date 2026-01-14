@@ -1,0 +1,12 @@
+# Object classification
+
+uint8 UNKNOWN=0
+uint8 CAR=1
+uint8 TRUCK=2
+uint8 BUS=3
+uint8 BICYCLE=4
+uint8 MOTORBIKE=5
+uint8 PEDESTRIAN=6
+
+uint8 label
+float32 probability

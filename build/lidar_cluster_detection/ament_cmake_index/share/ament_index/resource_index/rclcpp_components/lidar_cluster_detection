@@ -1,0 +1,3 @@
+lidar_cluster_detection::ClusterDetectionNode;lib/liblidar_cluster_detection_node_core.so
+lidar_cluster_detection::LidarPerceptionNode;lib/liblidar_cluster_detection_perception_node_core.so
+lidar_cluster_detection::VisualizationNode;lib/liblidar_cluster_detection_visualization_node_core.so

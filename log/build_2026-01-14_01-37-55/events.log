@@ -1,0 +1,1154 @@
+[0.000000] (-) TimerEvent: {}
+[0.000198] (lidar_cluster_detection) JobQueued: {'identifier': 'lidar_cluster_detection', 'dependencies': OrderedDict()}
+[0.000353] (lidar_cluster_detection) JobStarted: {'identifier': 'lidar_cluster_detection'}
+[0.007565] (lidar_cluster_detection) JobProgress: {'identifier': 'lidar_cluster_detection', 'progress': 'cmake'}
+[0.008800] (lidar_cluster_detection) Command: {'cmd': ['/usr/bin/cmake', '/home/wudi/autoware_lidar_detect/lidar_cluster_detection', '-DCMAKE_INSTALL_PREFIX=/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection'], 'cwd': '/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('C_INCLUDE_PATH', '/usr/local/cuda-11.6/include:'), ('LANGUAGE', 'zh_CN:zh:en_US:en'), ('USER', 'wudi'), ('LC_TIME', 'zh_CN.UTF-8'), ('SSH_AGENT_PID', '2123'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib:/opt/ros/galactic/opt/yaml_cpp_vendor/lib:/opt/ros/galactic/opt/rviz_ogre_vendor/lib:/opt/ros/galactic/lib/x86_64-linux-gnu:/opt/ros/galactic/lib:/usr/local/cuda-11.6/lib64:/usr/local/cuda-11.6/lib64:/usr/local/cuda/extras/CPUTI/lib64:/home/wudi/TensorRT-8.5.1.7/lib:/home/wudi/TensorRT-8.5.1.7/'), ('HOME', '/home/wudi'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('CONDA_SHLVL', '0'), ('TERM_PROGRAM_VERSION', '1.87.2'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/wudi/.nvm/versions/node/v22.21.1/bin'), ('NVM_INC', '/home/wudi/.nvm/versions/node/v22.21.1/include/node'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2021'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3634'), ('NVM_DIR', '/home/wudi/.nvm'), ('CPLUS_INCLUDE_PATH', '/usr/local/cuda-11.6/include:'), ('MANDATORY_PATH', '/usr/share/gconf/ubuntu.mandatory.path'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/wudi/autoware_lidar_detect/install'), ('ROS_DISTRO', 'galactic'), ('LOGNAME', 'wudi'), ('JOURNAL_STREAM', '8:50086'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('DEFAULTS_PATH', '/usr/share/gconf/ubuntu.default.path'), ('USERNAME', 'wudi'), ('ANTHROPIC_BASE_URL', 'https://pmpjfbhq.cn-nb1.rainapp.top'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/wudi/.nvm/versions/node/v22.21.1/bin:/opt/ros/galactic/bin:/home/wudi/anaconda3/condabin:/home/wudi/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/wudi/.local/bin:/usr/local/cuda-11.6/lib64:/usr/local/cuda/extras/CPUTI/lib64:/usr/local/cuda-11.6/bin:/usr/local/cuda-11.6/bin:/home/wudi/.local/bin:/home/wudi/TensorRT-8.5.1.7/bin'), ('SESSION_MANAGER', 'local/wudi3060ti:@/tmp/.ICE-unix/2151,unix/wudi3060ti:/tmp/.ICE-unix/2151'), ('INVOCATION_ID', '55be0c0dadee4915945ddd1c96564795'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('TensorRT_Lib', '/home/wudi/TensorRT-8.5.1.7/lib'), ('DISPLAY', ':1'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3a05eb2362.sock'), ('TERM_PROGRAM', 'vscode'), ('TensorRT_Inc', '/home/wudi/TensorRT-8.5.1.7/include'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection:/opt/ros/galactic'), ('CONDA_PYTHON_EXE', '/home/wudi/anaconda3/bin/python'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('ANTHROPIC_AUTH_TOKEN', 'sk-FAzk1Kh4tbdXJor24ETYvjebNVScgKcuyL2dXQX0V3pa2NIg'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection'), ('CUDA_HOME', '/usr/local/cuda-11.6'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/wudi/anaconda3/bin/conda'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages:/opt/ros/galactic/lib/python3.8/site-packages::/home/wudi/python_files/end2end/carla915/PythonAPI:/home/wudi/python_files/end2end/carla915/PythonAPI/carla:/home/wudi/python_files/end2end/carla915/PythonAPI/carla/dist/carla-0.9.15-py3.7-linux-x86_64.egg'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CUDA_PATH', '/usr/local/cuda-11.6'), ('CMAKE_PREFIX_PATH', '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection:/opt/ros/galactic')]), 'shell': False}
+[0.100017] (-) TimerEvent: {}
+[0.166655] (lidar_cluster_detection) StdoutLine: {'line': b'-- The C compiler identification is GNU 9.4.0\n'}
+[0.200176] (-) TimerEvent: {}
+[0.300613] (-) TimerEvent: {}
+[0.302263] (lidar_cluster_detection) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 9.4.0\n'}
+[0.306998] (lidar_cluster_detection) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc\n'}
+[0.374732] (lidar_cluster_detection) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc -- works\n'}
+[0.375740] (lidar_cluster_detection) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.400719] (-) TimerEvent: {}
+[0.425835] (lidar_cluster_detection) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.433051] (lidar_cluster_detection) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.433336] (lidar_cluster_detection) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.435181] (lidar_cluster_detection) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++\n'}
+[0.486858] (lidar_cluster_detection) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ -- works\n'}
+[0.487557] (lidar_cluster_detection) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.500836] (-) TimerEvent: {}
+[0.545150] (lidar_cluster_detection) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.552655] (lidar_cluster_detection) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.553071] (lidar_cluster_detection) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.555339] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found ament_cmake_auto: 1.1.6 (/opt/ros/galactic/share/ament_cmake_auto/cmake)\n'}
+[0.579823] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") \n'}
+[0.580006] (lidar_cluster_detection) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[0.600945] (-) TimerEvent: {}
+[0.637473] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.1.1 (/opt/ros/galactic/share/rosidl_default_generators/cmake)\n'}
+[0.639644] (lidar_cluster_detection) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.644324] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found rosidl_adapter: 2.2.3 (/opt/ros/galactic/share/rosidl_adapter/cmake)\n'}
+[0.701042] (-) TimerEvent: {}
+[0.736655] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "1.1.1f")  \n'}
+[0.756878] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/galactic/include  \n'}
+[0.801145] (-) TimerEvent: {}
+[0.810796] (lidar_cluster_detection) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.901243] (-) TimerEvent: {}
+[0.962873] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 3.3.1 (/opt/ros/galactic/share/rmw_implementation_cmake/cmake)\n'}
+[0.965153] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 0.22.6 (/opt/ros/galactic/share/rmw_cyclonedds_cpp/cmake)\n'}
+[0.978893] (lidar_cluster_detection) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[0.979558] (lidar_cluster_detection) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.001418] (-) TimerEvent: {}
+[1.037777] (lidar_cluster_detection) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.037927] (lidar_cluster_detection) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.089477] (lidar_cluster_detection) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed\n'}
+[1.089623] (lidar_cluster_detection) StdoutLine: {'line': b'-- Looking for pthread_create in pthreads\n'}
+[1.101518] (-) TimerEvent: {}
+[1.133387] (lidar_cluster_detection) StdoutLine: {'line': b'-- Looking for pthread_create in pthreads - not found\n'}
+[1.133536] (lidar_cluster_detection) StdoutLine: {'line': b'-- Looking for pthread_create in pthread\n'}
+[1.181154] (lidar_cluster_detection) StdoutLine: {'line': b'-- Looking for pthread_create in pthread - found\n'}
+[1.181901] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.201587] (-) TimerEvent: {}
+[1.301810] (-) TimerEvent: {}
+[1.402051] (-) TimerEvent: {}
+[1.502290] (-) TimerEvent: {}
+[1.547087] (lidar_cluster_detection) StdoutLine: {'line': b"-- Checking for module 'eigen3'\n"}
+[1.557402] (lidar_cluster_detection) StdoutLine: {'line': b'--   Found eigen3, version 3.3.7\n'}
+[1.587310] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") \n'}
+[1.587650] (lidar_cluster_detection) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.3.7)\n'}
+[1.602399] (-) TimerEvent: {}
+[1.619832] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found Boost: /usr/include (found suitable version "1.71.0", minimum required is "1.55.0") found components: system filesystem date_time iostreams regex \n'}
+[1.630514] (lidar_cluster_detection) StdoutLine: {'line': b"-- Checking for module 'flann'\n"}
+[1.641693] (lidar_cluster_detection) StdoutLine: {'line': b'--   Found flann, version 1.9.1\n'}
+[1.673821] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  \n'}
+[1.702497] (-) TimerEvent: {}
+[1.709532] (lidar_cluster_detection) StdoutLine: {'line': b'-- The imported target "vtkParseOGLExt" references the file\n'}
+[1.709655] (lidar_cluster_detection) StdoutLine: {'line': b'   "/usr/bin/vtkParseOGLExt-7.1"\n'}
+[1.709699] (lidar_cluster_detection) StdoutLine: {'line': b'but this file does not exist.  Possible reasons include:\n'}
+[1.709737] (lidar_cluster_detection) StdoutLine: {'line': b'* The file was deleted, renamed, or moved to another location.\n'}
+[1.709774] (lidar_cluster_detection) StdoutLine: {'line': b'* An install or uninstall procedure did not complete successfully.\n'}
+[1.709810] (lidar_cluster_detection) StdoutLine: {'line': b'* The installation package was faulty and contained\n'}
+[1.709847] (lidar_cluster_detection) StdoutLine: {'line': b'   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"\n'}
+[1.709883] (lidar_cluster_detection) StdoutLine: {'line': b'but not all the files it references.\n'}
+[1.709918] (lidar_cluster_detection) StdoutLine: {'line': b'\n'}
+[1.710215] (lidar_cluster_detection) StdoutLine: {'line': b'-- The imported target "vtkRenderingPythonTkWidgets" references the file\n'}
+[1.710295] (lidar_cluster_detection) StdoutLine: {'line': b'   "/usr/lib/x86_64-linux-gnu/libvtkRenderingPythonTkWidgets.so"\n'}
+[1.710339] (lidar_cluster_detection) StdoutLine: {'line': b'but this file does not exist.  Possible reasons include:\n'}
+[1.710378] (lidar_cluster_detection) StdoutLine: {'line': b'* The file was deleted, renamed, or moved to another location.\n'}
+[1.710417] (lidar_cluster_detection) StdoutLine: {'line': b'* An install or uninstall procedure did not complete successfully.\n'}
+[1.710454] (lidar_cluster_detection) StdoutLine: {'line': b'* The installation package was faulty and contained\n'}
+[1.710499] (lidar_cluster_detection) StdoutLine: {'line': b'   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"\n'}
+[1.710557] (lidar_cluster_detection) StdoutLine: {'line': b'but not all the files it references.\n'}
+[1.710603] (lidar_cluster_detection) StdoutLine: {'line': b'\n'}
+[1.710779] (lidar_cluster_detection) StdoutLine: {'line': b'-- The imported target "vtk" references the file\n'}
+[1.710846] (lidar_cluster_detection) StdoutLine: {'line': b'   "/usr/bin/vtk"\n'}
+[1.710888] (lidar_cluster_detection) StdoutLine: {'line': b'but this file does not exist.  Possible reasons include:\n'}
+[1.710929] (lidar_cluster_detection) StdoutLine: {'line': b'* The file was deleted, renamed, or moved to another location.\n'}
+[1.710968] (lidar_cluster_detection) StdoutLine: {'line': b'* An install or uninstall procedure did not complete successfully.\n'}
+[1.711104] (lidar_cluster_detection) StdoutLine: {'line': b'* The installation package was faulty and contained\n'}
+[1.711154] (lidar_cluster_detection) StdoutLine: {'line': b'   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"\n'}
+[1.711192] (lidar_cluster_detection) StdoutLine: {'line': b'but not all the files it references.\n'}
+[1.711229] (lidar_cluster_detection) StdoutLine: {'line': b'\n'}
+[1.711265] (lidar_cluster_detection) StdoutLine: {'line': b'-- The imported target "pvtk" references the file\n'}
+[1.711302] (lidar_cluster_detection) StdoutLine: {'line': b'   "/usr/bin/pvtk"\n'}
+[1.711339] (lidar_cluster_detection) StdoutLine: {'line': b'but this file does not exist.  Possible reasons include:\n'}
+[1.711376] (lidar_cluster_detection) StdoutLine: {'line': b'* The file was deleted, renamed, or moved to another location.\n'}
+[1.711417] (lidar_cluster_detection) StdoutLine: {'line': b'* An install or uninstall procedure did not complete successfully.\n'}
+[1.711454] (lidar_cluster_detection) StdoutLine: {'line': b'* The installation package was faulty and contained\n'}
+[1.711493] (lidar_cluster_detection) StdoutLine: {'line': b'   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"\n'}
+[1.711528] (lidar_cluster_detection) StdoutLine: {'line': b'but not all the files it references.\n'}
+[1.711568] (lidar_cluster_detection) StdoutLine: {'line': b'\n'}
+[1.729069] (lidar_cluster_detection) StdoutLine: {'line': b"-- Checking for module 'libusb-1.0'\n"}
+[1.739616] (lidar_cluster_detection) StdoutLine: {'line': b'--   Found libusb-1.0, version 1.0.23\n'}
+[1.770697] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found USB_10: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  \n'}
+[1.802645] (-) TimerEvent: {}
+[1.850203] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found OpenNI: /usr/lib/libOpenNI.so  \n'}
+[1.850494] (lidar_cluster_detection) StdoutLine: {'line': b'-- OpenNI found (include: /usr/include/ni, lib: /usr/lib/libOpenNI.so)\n'}
+[1.902778] (-) TimerEvent: {}
+[1.943574] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found OpenNI2: /usr/lib/libOpenNI2.so  \n'}
+[1.943860] (lidar_cluster_detection) StdoutLine: {'line': b'-- OpenNI2 found (include: /usr/include/openni2, lib: /usr/lib/libOpenNI2.so)\n'}
+[1.943969] (lidar_cluster_detection) StderrLine: {'line': b'** WARNING ** io features related to pcap will be disabled\n'}
+[1.944091] (lidar_cluster_detection) StderrLine: {'line': b'** WARNING ** io features related to png will be disabled\n'}
+[1.955363] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found libusb-1.0: /usr/include  \n'}
+[1.955567] (lidar_cluster_detection) StderrLine: {'line': b'** WARNING ** io features related to libusb-1.0 will be disabled\n'}
+[1.959877] (lidar_cluster_detection) StdoutLine: {'line': b'-- OpenNI found (include: /usr/include/ni, lib: /usr/lib/libOpenNI.so)\n'}
+[1.963851] (lidar_cluster_detection) StdoutLine: {'line': b'-- OpenNI2 found (include: /usr/include/openni2, lib: /usr/lib/libOpenNI2.so)\n'}
+[1.983411] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found Qhull: optimized;/usr/lib/x86_64-linux-gnu/libqhull.so;debug;/usr/lib/x86_64-linux-gnu/libqhull.so  \n'}
+[1.983606] (lidar_cluster_detection) StdoutLine: {'line': b'-- QHULL found (include: /usr/include, lib: optimized;/usr/lib/x86_64-linux-gnu/libqhull.so;debug;/usr/lib/x86_64-linux-gnu/libqhull.so)\n'}
+[1.987737] (lidar_cluster_detection) StdoutLine: {'line': b'-- OpenNI found (include: /usr/include/ni, lib: /usr/lib/libOpenNI.so)\n'}
+[1.994931] (lidar_cluster_detection) StdoutLine: {'line': b'-- looking for PCL_COMMON\n'}
+[1.995792] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  \n'}
+[1.995934] (lidar_cluster_detection) StdoutLine: {'line': b'-- looking for PCL_KDTREE\n'}
+[1.996577] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  \n'}
+[1.996706] (lidar_cluster_detection) StdoutLine: {'line': b'-- looking for PCL_OCTREE\n'}
+[1.997337] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  \n'}
+[1.997455] (lidar_cluster_detection) StdoutLine: {'line': b'-- looking for PCL_SEARCH\n'}
+[1.998036] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  \n'}
+[1.998204] (lidar_cluster_detection) StdoutLine: {'line': b'-- looking for PCL_SAMPLE_CONSENSUS\n'}
+[1.998827] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  \n'}
+[1.998968] (lidar_cluster_detection) StdoutLine: {'line': b'-- looking for PCL_FILTERS\n'}
+[1.999669] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  \n'}
+[1.999954] (lidar_cluster_detection) StdoutLine: {'line': b'-- looking for PCL_2D\n'}
+[2.000240] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PCL_2D: /usr/include/pcl-1.10  \n'}
+[2.000451] (lidar_cluster_detection) StdoutLine: {'line': b'-- looking for PCL_GEOMETRY\n'}
+[2.000642] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PCL_GEOMETRY: /usr/include/pcl-1.10  \n'}
+[2.000764] (lidar_cluster_detection) StdoutLine: {'line': b'-- looking for PCL_IO\n'}
+[2.001395] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  \n'}
+[2.001553] (lidar_cluster_detection) StdoutLine: {'line': b'-- looking for PCL_FEATURES\n'}
+[2.002221] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  \n'}
+[2.002394] (lidar_cluster_detection) StdoutLine: {'line': b'-- looking for PCL_ML\n'}
+[2.002812] (-) TimerEvent: {}
+[2.003007] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  \n'}
+[2.003210] (lidar_cluster_detection) StdoutLine: {'line': b'-- looking for PCL_SEGMENTATION\n'}
+[2.003925] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  \n'}
+[2.004330] (lidar_cluster_detection) StdoutLine: {'line': b'-- looking for PCL_VISUALIZATION\n'}
+[2.005106] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  \n'}
+[2.005294] (lidar_cluster_detection) StdoutLine: {'line': b'-- looking for PCL_SURFACE\n'}
+[2.005991] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  \n'}
+[2.006181] (lidar_cluster_detection) StdoutLine: {'line': b'-- looking for PCL_REGISTRATION\n'}
+[2.006834] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  \n'}
+[2.007035] (lidar_cluster_detection) StdoutLine: {'line': b'-- looking for PCL_KEYPOINTS\n'}
+[2.008079] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  \n'}
+[2.008289] (lidar_cluster_detection) StdoutLine: {'line': b'-- looking for PCL_TRACKING\n'}
+[2.009025] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  \n'}
+[2.009219] (lidar_cluster_detection) StdoutLine: {'line': b'-- looking for PCL_RECOGNITION\n'}
+[2.009829] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  \n'}
+[2.010249] (lidar_cluster_detection) StdoutLine: {'line': b'-- looking for PCL_STEREO\n'}
+[2.011335] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  \n'}
+[2.011580] (lidar_cluster_detection) StdoutLine: {'line': b'-- looking for PCL_APPS\n'}
+[2.012208] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  \n'}
+[2.012738] (lidar_cluster_detection) StdoutLine: {'line': b'-- looking for PCL_IN_HAND_SCANNER\n'}
+[2.012958] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.10  \n'}
+[2.013031] (lidar_cluster_detection) StdoutLine: {'line': b'-- looking for PCL_POINT_CLOUD_EDITOR\n'}
+[2.014180] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.10  \n'}
+[2.014298] (lidar_cluster_detection) StdoutLine: {'line': b'-- looking for PCL_OUTOFCORE\n'}
+[2.015032] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  \n'}
+[2.015264] (lidar_cluster_detection) StdoutLine: {'line': b'-- looking for PCL_PEOPLE\n'}
+[2.015948] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  \n'}
+[2.016759] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PCL: pcl_common;pcl_kdtree;pcl_octree;pcl_search;pcl_sample_consensus;pcl_filters;pcl_io;pcl_features;pcl_ml;pcl_segmentation;pcl_visualization;pcl_surface;pcl_registration;pcl_keypoints;pcl_tracking;pcl_recognition;pcl_stereo;pcl_apps;pcl_outofcore;pcl_people;/usr/lib/x86_64-linux-gnu/libboost_system.so;/usr/lib/x86_64-linux-gnu/libboost_filesystem.so;/usr/lib/x86_64-linux-gnu/libboost_date_time.so;/usr/lib/x86_64-linux-gnu/libboost_iostreams.so;/usr/lib/x86_64-linux-gnu/libboost_regex.so;optimized;/usr/lib/x86_64-linux-gnu/libqhull.so;debug;/usr/lib/x86_64-linux-gnu/libqhull.so;/usr/lib/libOpenNI.so;/usr/lib/libOpenNI2.so;vtkChartsCore;vtkCommonColor;vtkCommonCore;vtksys;vtkCommonDataModel;vtkCommonMath;vtkCommonMisc;vtkCommonSystem;vtkCommonTransforms;vtkCommonExecutionModel;vtkFiltersGeneral;vtkCommonComputationalGeometry;vtkFiltersCore;vtkInfovisCore;vtkFiltersExtraction;vtkFiltersStatistics;vtkImagingFourier;vtkImagingCore;vtkalglib;vtkRenderingContext2D;vtkRenderingCore;vtkFiltersGeometry;vtkFiltersSources;vtkRenderingFreeType;/usr/lib/x86_64-linux-gnu/libfreetype.so;/usr/lib/x86_64-linux-gnu/libz.so;vtkFiltersModeling;vtkImagingSources;vtkInteractionStyle;vtkInteractionWidgets;vtkFiltersHybrid;vtkImagingColor;vtkImagingGeneral;vtkImagingHybrid;vtkIOImage;vtkDICOMParser;vtkmetaio;/usr/lib/x86_64-linux-gnu/libjpeg.so;/usr/lib/x86_64-linux-gnu/libpng.so;/usr/lib/x86_64-linux-gnu/libtiff.so;vtkRenderingAnnotation;vtkRenderingVolume;vtkIOXML;vtkIOCore;vtkIOXMLParser;/usr/lib/x86_64-linux-gnu/libexpat.so;vtkIOGeometry;vtkIOLegacy;vtkIOPLY;vtkRenderingLOD;vtkViewsContext2D;vtkViewsCore;vtkRenderingContextOpenGL2;vtkRenderingOpenGL2;FLANN::FLANN  \n'}
+[2.033666] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") \n'}
+[2.102953] (-) TimerEvent: {}
+[2.162859] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.9.2 (/opt/ros/galactic/share/ament_cmake_ros/cmake)\n'}
+[2.203056] (-) TimerEvent: {}
+[2.303333] (-) TimerEvent: {}
+[2.363415] (lidar_cluster_detection) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.403457] (-) TimerEvent: {}
+[2.468545] (lidar_cluster_detection) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.488315] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3.5") \n'}
+[2.489326] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found python_cmake_module: 0.8.1 (/opt/ros/galactic/share/python_cmake_module/cmake)\n'}
+[2.503571] (-) TimerEvent: {}
+[2.509021] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.8.so (found suitable version "3.8.10", minimum required is "3.5") \n'}
+[2.509182] (lidar_cluster_detection) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[2.509241] (lidar_cluster_detection) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.8\n'}
+[2.509287] (lidar_cluster_detection) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.8.so\n'}
+[2.523973] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[2.603694] (-) TimerEvent: {}
+[2.703950] (-) TimerEvent: {}
+[2.715583] (lidar_cluster_detection) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.10.7 (/opt/ros/galactic/share/ament_lint_auto/cmake)\n'}
+[2.735441] (lidar_cluster_detection) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[2.736869] (lidar_cluster_detection) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[2.741074] (lidar_cluster_detection) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/wudi/autoware_lidar_detect/lidar_cluster_detection/include;$<BUILD_INTERFACE:/home/wudi/autoware_lidar_detect/lidar_cluster_detection/include>\n'}
+[2.741148] (lidar_cluster_detection) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[2.742724] (lidar_cluster_detection) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[2.742795] (lidar_cluster_detection) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[2.743252] (lidar_cluster_detection) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[2.743802] (lidar_cluster_detection) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[2.744312] (lidar_cluster_detection) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the style conventions in PEP 257\n"}
+[2.745512] (lidar_cluster_detection) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[2.745554] (lidar_cluster_detection) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[2.746013] (lidar_cluster_detection) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.749534] (lidar_cluster_detection) StdoutLine: {'line': b'-- Configuring done\n'}
+[2.804058] (-) TimerEvent: {}
+[2.904312] (-) TimerEvent: {}
+[2.926104] (lidar_cluster_detection) StdoutLine: {'line': b'-- Generating done\n'}
+[3.001680] (lidar_cluster_detection) StdoutLine: {'line': b'-- Build files have been written to: /home/wudi/autoware_lidar_detect/build/lidar_cluster_detection\n'}
+[3.004436] (-) TimerEvent: {}
+[3.013084] (lidar_cluster_detection) CommandEnded: {'returncode': 0}
+[3.013608] (lidar_cluster_detection) JobProgress: {'identifier': 'lidar_cluster_detection', 'progress': 'build'}
+[3.014171] (lidar_cluster_detection) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection', '--', '-j12', '-l12'], 'cwd': '/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('C_INCLUDE_PATH', '/usr/local/cuda-11.6/include:'), ('LANGUAGE', 'zh_CN:zh:en_US:en'), ('USER', 'wudi'), ('LC_TIME', 'zh_CN.UTF-8'), ('SSH_AGENT_PID', '2123'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib:/opt/ros/galactic/opt/yaml_cpp_vendor/lib:/opt/ros/galactic/opt/rviz_ogre_vendor/lib:/opt/ros/galactic/lib/x86_64-linux-gnu:/opt/ros/galactic/lib:/usr/local/cuda-11.6/lib64:/usr/local/cuda-11.6/lib64:/usr/local/cuda/extras/CPUTI/lib64:/home/wudi/TensorRT-8.5.1.7/lib:/home/wudi/TensorRT-8.5.1.7/'), ('HOME', '/home/wudi'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('CONDA_SHLVL', '0'), ('TERM_PROGRAM_VERSION', '1.87.2'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/wudi/.nvm/versions/node/v22.21.1/bin'), ('NVM_INC', '/home/wudi/.nvm/versions/node/v22.21.1/include/node'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2021'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3634'), ('NVM_DIR', '/home/wudi/.nvm'), ('CPLUS_INCLUDE_PATH', '/usr/local/cuda-11.6/include:'), ('MANDATORY_PATH', '/usr/share/gconf/ubuntu.mandatory.path'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/wudi/autoware_lidar_detect/install'), ('ROS_DISTRO', 'galactic'), ('LOGNAME', 'wudi'), ('JOURNAL_STREAM', '8:50086'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('DEFAULTS_PATH', '/usr/share/gconf/ubuntu.default.path'), ('USERNAME', 'wudi'), ('ANTHROPIC_BASE_URL', 'https://pmpjfbhq.cn-nb1.rainapp.top'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/wudi/.nvm/versions/node/v22.21.1/bin:/opt/ros/galactic/bin:/home/wudi/anaconda3/condabin:/home/wudi/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/wudi/.local/bin:/usr/local/cuda-11.6/lib64:/usr/local/cuda/extras/CPUTI/lib64:/usr/local/cuda-11.6/bin:/usr/local/cuda-11.6/bin:/home/wudi/.local/bin:/home/wudi/TensorRT-8.5.1.7/bin'), ('SESSION_MANAGER', 'local/wudi3060ti:@/tmp/.ICE-unix/2151,unix/wudi3060ti:/tmp/.ICE-unix/2151'), ('INVOCATION_ID', '55be0c0dadee4915945ddd1c96564795'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('TensorRT_Lib', '/home/wudi/TensorRT-8.5.1.7/lib'), ('DISPLAY', ':1'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3a05eb2362.sock'), ('TERM_PROGRAM', 'vscode'), ('TensorRT_Inc', '/home/wudi/TensorRT-8.5.1.7/include'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection:/opt/ros/galactic'), ('CONDA_PYTHON_EXE', '/home/wudi/anaconda3/bin/python'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('ANTHROPIC_AUTH_TOKEN', 'sk-FAzk1Kh4tbdXJor24ETYvjebNVScgKcuyL2dXQX0V3pa2NIg'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection'), ('CUDA_HOME', '/usr/local/cuda-11.6'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/wudi/anaconda3/bin/conda'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages:/opt/ros/galactic/lib/python3.8/site-packages::/home/wudi/python_files/end2end/carla915/PythonAPI:/home/wudi/python_files/end2end/carla915/PythonAPI/carla:/home/wudi/python_files/end2end/carla915/PythonAPI/carla/dist/carla-0.9.15-py3.7-linux-x86_64.egg'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CUDA_PATH', '/usr/local/cuda-11.6'), ('CMAKE_PREFIX_PATH', '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection:/opt/ros/galactic')]), 'shell': False}
+[3.046807] (lidar_cluster_detection) StdoutLine: {'line': b'[  0%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[3.047140] (lidar_cluster_detection) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target visualization_node\x1b[0m\n'}
+[3.047230] (lidar_cluster_detection) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target cluster_detection_node\x1b[0m\n'}
+[3.047296] (lidar_cluster_detection) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target lidar_perception_node\x1b[0m\n'}
+[3.047352] (lidar_cluster_detection) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target lidar_cluster_detection__cpp\x1b[0m\n'}
+[3.055985] (lidar_cluster_detection) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[3.104539] (-) TimerEvent: {}
+[3.112909] (lidar_cluster_detection) StdoutLine: {'line': b'[  1%] \x1b[32mBuilding CXX object CMakeFiles/cluster_detection_node.dir/rclcpp_components/node_main_cluster_detection_node.cpp.o\x1b[0m\n'}
+[3.113483] (lidar_cluster_detection) StdoutLine: {'line': b'[  3%] \x1b[32mBuilding CXX object CMakeFiles/lidar_perception_node.dir/rclcpp_components/node_main_lidar_perception_node.cpp.o\x1b[0m\n'}
+[3.113560] (lidar_cluster_detection) StdoutLine: {'line': b'[  3%] \x1b[32mBuilding CXX object CMakeFiles/visualization_node.dir/rclcpp_components/node_main_visualization_node.cpp.o\x1b[0m\n'}
+[3.204653] (-) TimerEvent: {}
+[3.304882] (-) TimerEvent: {}
+[3.405174] (-) TimerEvent: {}
+[3.505454] (-) TimerEvent: {}
+[3.605751] (-) TimerEvent: {}
+[3.684711] (lidar_cluster_detection) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target lidar_cluster_detection__rosidl_generator_c\x1b[0m\n'}
+[3.705867] (-) TimerEvent: {}
+[3.713401] (lidar_cluster_detection) StdoutLine: {'line': b'[  4%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_generator_c.dir/rosidl_generator_c/lidar_cluster_detection/msg/detail/object_classification__functions.c.o\x1b[0m\n'}
+[3.719142] (lidar_cluster_detection) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_generator_c.dir/rosidl_generator_c/lidar_cluster_detection/msg/detail/detected_object__functions.c.o\x1b[0m\n'}
+[3.725001] (lidar_cluster_detection) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_generator_c.dir/rosidl_generator_c/lidar_cluster_detection/msg/detail/shape__functions.c.o\x1b[0m\n'}
+[3.727687] (lidar_cluster_detection) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_generator_c.dir/rosidl_generator_c/lidar_cluster_detection/msg/detail/detected_objects__functions.c.o\x1b[0m\n'}
+[3.741535] (lidar_cluster_detection) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_generator_c.dir/rosidl_generator_c/lidar_cluster_detection/msg/detail/detected_object_with_feature__functions.c.o\x1b[0m\n'}
+[3.752590] (lidar_cluster_detection) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_generator_c.dir/rosidl_generator_c/lidar_cluster_detection/msg/detail/tracked_objects__functions.c.o\x1b[0m\n'}
+[3.752813] (lidar_cluster_detection) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_generator_c.dir/rosidl_generator_c/lidar_cluster_detection/msg/detail/tracked_object__functions.c.o\x1b[0m\n'}
+[3.752910] (lidar_cluster_detection) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_generator_c.dir/rosidl_generator_c/lidar_cluster_detection/msg/detail/detected_objects_with_feature__functions.c.o\x1b[0m\n'}
+[3.752995] (lidar_cluster_detection) StdoutLine: {'line': b'[  9%] Built target lidar_cluster_detection__cpp\n'}
+[3.766435] (lidar_cluster_detection) StdoutLine: {'line': b'[ 10%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[3.771354] (lidar_cluster_detection) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_generator_c.dir/rosidl_generator_c/lidar_cluster_detection/msg/detail/predicted_path__functions.c.o\x1b[0m\n'}
+[3.779511] (lidar_cluster_detection) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_generator_c.dir/rosidl_generator_c/lidar_cluster_detection/msg/detail/predicted_object__functions.c.o\x1b[0m\n'}
+[3.780312] (lidar_cluster_detection) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_generator_c.dir/rosidl_generator_c/lidar_cluster_detection/msg/detail/predicted_objects__functions.c.o\x1b[0m\n'}
+[3.800572] (lidar_cluster_detection) StdoutLine: {'line': b'[ 14%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[3.805097] (lidar_cluster_detection) StdoutLine: {'line': b'[ 15%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[3.806034] (-) TimerEvent: {}
+[3.839347] (lidar_cluster_detection) StdoutLine: {'line': b'[ 15%] \x1b[32m\x1b[1mLinking C shared library liblidar_cluster_detection__rosidl_generator_c.so\x1b[0m\n'}
+[3.885743] (lidar_cluster_detection) StdoutLine: {'line': b'[ 15%] Built target lidar_cluster_detection__rosidl_generator_c\n'}
+[3.898304] (lidar_cluster_detection) StdoutLine: {'line': b'[ 17%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[3.898504] (lidar_cluster_detection) StdoutLine: {'line': b'[ 17%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[3.906107] (-) TimerEvent: {}
+[4.006385] (-) TimerEvent: {}
+[4.106845] (-) TimerEvent: {}
+[4.207345] (-) TimerEvent: {}
+[4.307869] (-) TimerEvent: {}
+[4.358882] (lidar_cluster_detection) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target lidar_cluster_detection__rosidl_typesupport_introspection_cpp\x1b[0m\n'}
+[4.386004] (lidar_cluster_detection) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target lidar_cluster_detection__rosidl_typesupport_cpp\x1b[0m\n'}
+[4.388836] (lidar_cluster_detection) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lidar_cluster_detection/msg/detail/shape__type_support.cpp.o\x1b[0m\n'}
+[4.389040] (lidar_cluster_detection) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lidar_cluster_detection/msg/detail/detected_object__type_support.cpp.o\x1b[0m\n'}
+[4.389124] (lidar_cluster_detection) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lidar_cluster_detection/msg/detail/object_classification__type_support.cpp.o\x1b[0m\n'}
+[4.390247] (lidar_cluster_detection) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lidar_cluster_detection/msg/detail/detected_objects__type_support.cpp.o\x1b[0m\n'}
+[4.401044] (lidar_cluster_detection) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lidar_cluster_detection/msg/detail/detected_object_with_feature__type_support.cpp.o\x1b[0m\n'}
+[4.407968] (-) TimerEvent: {}
+[4.411171] (lidar_cluster_detection) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lidar_cluster_detection/msg/object_classification__type_support.cpp.o\x1b[0m\n'}
+[4.508289] (-) TimerEvent: {}
+[4.578832] (lidar_cluster_detection) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target lidar_cluster_detection__rosidl_typesupport_c\x1b[0m\n'}
+[4.609015] (-) TimerEvent: {}
+[4.651490] (lidar_cluster_detection) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_c.dir/rosidl_typesupport_c/lidar_cluster_detection/msg/object_classification__type_support.cpp.o\x1b[0m\n'}
+[4.686930] (lidar_cluster_detection) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_c.dir/rosidl_typesupport_c/lidar_cluster_detection/msg/shape__type_support.cpp.o\x1b[0m\n'}
+[4.709673] (-) TimerEvent: {}
+[4.712688] (lidar_cluster_detection) StdoutLine: {'line': b'[ 24%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lidar_cluster_detection/msg/detail/detected_objects_with_feature__type_support.cpp.o\x1b[0m\n'}
+[4.729805] (lidar_cluster_detection) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_c.dir/rosidl_typesupport_c/lidar_cluster_detection/msg/detected_object__type_support.cpp.o\x1b[0m\n'}
+[4.731079] (lidar_cluster_detection) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lidar_cluster_detection/msg/shape__type_support.cpp.o\x1b[0m\n'}
+[4.774239] (lidar_cluster_detection) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_c.dir/rosidl_typesupport_c/lidar_cluster_detection/msg/detected_objects__type_support.cpp.o\x1b[0m\n'}
+[4.791698] (lidar_cluster_detection) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lidar_cluster_detection/msg/detail/tracked_object__type_support.cpp.o\x1b[0m\n'}
+[4.800306] (lidar_cluster_detection) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lidar_cluster_detection/msg/detail/tracked_objects__type_support.cpp.o\x1b[0m\n'}
+[4.809787] (-) TimerEvent: {}
+[4.812948] (lidar_cluster_detection) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_c.dir/rosidl_typesupport_c/lidar_cluster_detection/msg/detected_object_with_feature__type_support.cpp.o\x1b[0m\n'}
+[4.826630] (lidar_cluster_detection) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lidar_cluster_detection/msg/detail/predicted_path__type_support.cpp.o\x1b[0m\n'}
+[4.842413] (lidar_cluster_detection) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target lidar_cluster_detection__rosidl_typesupport_introspection_c\x1b[0m\n'}
+[4.853720] (lidar_cluster_detection) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lidar_cluster_detection/msg/detail/predicted_object__type_support.cpp.o\x1b[0m\n'}
+[4.854690] (lidar_cluster_detection) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp\x1b[0m\n'}
+[4.870227] (lidar_cluster_detection) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_c.dir/rosidl_typesupport_c/lidar_cluster_detection/msg/detected_objects_with_feature__type_support.cpp.o\x1b[0m\n'}
+[4.889940] (lidar_cluster_detection) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lidar_cluster_detection/msg/detail/dds_fastrtps/object_classification__type_support.cpp.o\x1b[0m\n'}
+[4.909911] (-) TimerEvent: {}
+[4.925757] (lidar_cluster_detection) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_c.dir/rosidl_typesupport_c/lidar_cluster_detection/msg/tracked_object__type_support.cpp.o\x1b[0m\n'}
+[4.926038] (lidar_cluster_detection) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lidar_cluster_detection/msg/detail/object_classification__type_support.c.o\x1b[0m\n'}
+[4.984432] (lidar_cluster_detection) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_c.dir/rosidl_typesupport_c/lidar_cluster_detection/msg/tracked_objects__type_support.cpp.o\x1b[0m\n'}
+[4.987413] (lidar_cluster_detection) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lidar_cluster_detection/msg/detail/shape__type_support.c.o\x1b[0m\n'}
+[5.010053] (-) TimerEvent: {}
+[5.043292] (lidar_cluster_detection) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lidar_cluster_detection/msg/detected_object__type_support.cpp.o\x1b[0m\n'}
+[5.082704] (lidar_cluster_detection) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lidar_cluster_detection/msg/detail/detected_object__type_support.c.o\x1b[0m\n'}
+[5.101126] (lidar_cluster_detection) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_c.dir/rosidl_typesupport_c/lidar_cluster_detection/msg/predicted_path__type_support.cpp.o\x1b[0m\n'}
+[5.110173] (-) TimerEvent: {}
+[5.155949] (lidar_cluster_detection) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lidar_cluster_detection/msg/detail/detected_objects__type_support.c.o\x1b[0m\n'}
+[5.162274] (lidar_cluster_detection) StdoutLine: {'line': b'[ 39%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_c.dir/rosidl_typesupport_c/lidar_cluster_detection/msg/predicted_object__type_support.cpp.o\x1b[0m\n'}
+[5.182454] (lidar_cluster_detection) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lidar_cluster_detection/msg/detected_objects__type_support.cpp.o\x1b[0m\n'}
+[5.197017] (lidar_cluster_detection) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_c.dir/rosidl_typesupport_c/lidar_cluster_detection/msg/predicted_objects__type_support.cpp.o\x1b[0m\n'}
+[5.197320] (lidar_cluster_detection) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lidar_cluster_detection/msg/detail/detected_object_with_feature__type_support.c.o\x1b[0m\n'}
+[5.206047] (lidar_cluster_detection) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lidar_cluster_detection/msg/detail/detected_objects_with_feature__type_support.c.o\x1b[0m\n'}
+[5.210273] (-) TimerEvent: {}
+[5.212035] (lidar_cluster_detection) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lidar_cluster_detection/msg/detail/dds_fastrtps/shape__type_support.cpp.o\x1b[0m\n'}
+[5.235350] (lidar_cluster_detection) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lidar_cluster_detection/msg/detail/predicted_objects__type_support.cpp.o\x1b[0m\n'}
+[5.237067] (lidar_cluster_detection) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lidar_cluster_detection/msg/detail/tracked_object__type_support.c.o\x1b[0m\n'}
+[5.241468] (lidar_cluster_detection) StdoutLine: {'line': b'[ 43%] \x1b[32m\x1b[1mLinking CXX shared library liblidar_cluster_detection__rosidl_typesupport_c.so\x1b[0m\n'}
+[5.251359] (lidar_cluster_detection) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lidar_cluster_detection/msg/detail/tracked_objects__type_support.c.o\x1b[0m\n'}
+[5.281599] (lidar_cluster_detection) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lidar_cluster_detection/msg/detail/predicted_path__type_support.c.o\x1b[0m\n'}
+[5.292638] (lidar_cluster_detection) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lidar_cluster_detection/msg/detail/predicted_object__type_support.c.o\x1b[0m\n'}
+[5.299290] (lidar_cluster_detection) StdoutLine: {'line': b'[ 45%] Built target lidar_cluster_detection__rosidl_typesupport_c\n'}
+[5.310388] (-) TimerEvent: {}
+[5.310856] (lidar_cluster_detection) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lidar_cluster_detection/msg/detail/predicted_objects__type_support.c.o\x1b[0m\n'}
+[5.323549] (lidar_cluster_detection) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lidar_cluster_detection/msg/detail/dds_fastrtps/detected_object__type_support.cpp.o\x1b[0m\n'}
+[5.341403] (lidar_cluster_detection) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lidar_cluster_detection/msg/detail/dds_fastrtps/detected_objects__type_support.cpp.o\x1b[0m\n'}
+[5.343895] (lidar_cluster_detection) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lidar_cluster_detection/msg/detected_object_with_feature__type_support.cpp.o\x1b[0m\n'}
+[5.353141] (lidar_cluster_detection) StdoutLine: {'line': b'[ 49%] \x1b[32m\x1b[1mLinking C shared library liblidar_cluster_detection__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[5.355536] (lidar_cluster_detection) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lidar_cluster_detection/msg/detected_objects_with_feature__type_support.cpp.o\x1b[0m\n'}
+[5.390524] (lidar_cluster_detection) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lidar_cluster_detection/msg/detail/dds_fastrtps/detected_object_with_feature__type_support.cpp.o\x1b[0m\n'}
+[5.405032] (lidar_cluster_detection) StdoutLine: {'line': b'[ 51%] Built target lidar_cluster_detection__rosidl_typesupport_introspection_c\n'}
+[5.410500] (-) TimerEvent: {}
+[5.416386] (lidar_cluster_detection) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lidar_cluster_detection/msg/detail/dds_fastrtps/detected_objects_with_feature__type_support.cpp.o\x1b[0m\n'}
+[5.501006] (lidar_cluster_detection) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lidar_cluster_detection/msg/tracked_object__type_support.cpp.o\x1b[0m\n'}
+[5.510609] (-) TimerEvent: {}
+[5.611088] (-) TimerEvent: {}
+[5.678572] (lidar_cluster_detection) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lidar_cluster_detection/msg/detail/dds_fastrtps/tracked_object__type_support.cpp.o\x1b[0m\n'}
+[5.682091] (lidar_cluster_detection) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lidar_cluster_detection/msg/tracked_objects__type_support.cpp.o\x1b[0m\n'}
+[5.690559] (lidar_cluster_detection) StdoutLine: {'line': b'[ 55%] \x1b[32m\x1b[1mLinking CXX shared library liblidar_cluster_detection__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[5.700308] (lidar_cluster_detection) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lidar_cluster_detection/msg/predicted_path__type_support.cpp.o\x1b[0m\n'}
+[5.711210] (-) TimerEvent: {}
+[5.811578] (-) TimerEvent: {}
+[5.829167] (lidar_cluster_detection) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lidar_cluster_detection/msg/predicted_object__type_support.cpp.o\x1b[0m\n'}
+[5.847354] (lidar_cluster_detection) StdoutLine: {'line': b'[ 56%] Built target lidar_cluster_detection__rosidl_typesupport_introspection_cpp\n'}
+[5.858374] (lidar_cluster_detection) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lidar_cluster_detection/msg/predicted_objects__type_support.cpp.o\x1b[0m\n'}
+[5.858622] (lidar_cluster_detection) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lidar_cluster_detection/msg/detail/dds_fastrtps/tracked_objects__type_support.cpp.o\x1b[0m\n'}
+[5.911694] (-) TimerEvent: {}
+[5.925101] (lidar_cluster_detection) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lidar_cluster_detection/msg/detail/dds_fastrtps/predicted_path__type_support.cpp.o\x1b[0m\n'}
+[5.947868] (lidar_cluster_detection) StdoutLine: {'line': b'[ 60%] \x1b[32m\x1b[1mLinking CXX executable visualization_node\x1b[0m\n'}
+[5.948829] (lidar_cluster_detection) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lidar_cluster_detection/msg/detail/dds_fastrtps/predicted_object__type_support.cpp.o\x1b[0m\n'}
+[5.966091] (lidar_cluster_detection) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking CXX executable cluster_detection_node\x1b[0m\n'}
+[6.011812] (-) TimerEvent: {}
+[6.020043] (lidar_cluster_detection) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lidar_cluster_detection/msg/detail/dds_fastrtps/predicted_objects__type_support.cpp.o\x1b[0m\n'}
+[6.111932] (-) TimerEvent: {}
+[6.124625] (lidar_cluster_detection) StdoutLine: {'line': b'[ 62%] Built target visualization_node\n'}
+[6.124859] (lidar_cluster_detection) StdoutLine: {'line': b'[ 63%] \x1b[32m\x1b[1mLinking CXX executable lidar_perception_node\x1b[0m\n'}
+[6.128778] (lidar_cluster_detection) StdoutLine: {'line': b'[ 63%] Built target cluster_detection_node\n'}
+[6.134154] (lidar_cluster_detection) StdoutLine: {'line': b'[ 64%] \x1b[32m\x1b[1mLinking CXX shared library liblidar_cluster_detection__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[6.169887] (lidar_cluster_detection) StdoutLine: {'line': b'[ 64%] Built target lidar_cluster_detection__rosidl_typesupport_cpp\n'}
+[6.212047] (-) TimerEvent: {}
+[6.223756] (lidar_cluster_detection) StdoutLine: {'line': b'[ 64%] Built target lidar_perception_node\n'}
+[6.312152] (-) TimerEvent: {}
+[6.412458] (-) TimerEvent: {}
+[6.412744] (lidar_cluster_detection) StdoutLine: {'line': b'[ 65%] \x1b[32m\x1b[1mLinking CXX shared library liblidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[6.486027] (lidar_cluster_detection) StdoutLine: {'line': b'[ 65%] Built target lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp\n'}
+[6.493513] (lidar_cluster_detection) StdoutLine: {'line': b'[ 65%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[6.512562] (-) TimerEvent: {}
+[6.612809] (-) TimerEvent: {}
+[6.713070] (-) TimerEvent: {}
+[6.813309] (-) TimerEvent: {}
+[6.913561] (-) TimerEvent: {}
+[6.924058] (lidar_cluster_detection) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target lidar_cluster_detection__rosidl_typesupport_fastrtps_c\x1b[0m\n'}
+[6.949734] (lidar_cluster_detection) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lidar_cluster_detection/msg/detail/object_classification__type_support_c.cpp.o\x1b[0m\n'}
+[6.949952] (lidar_cluster_detection) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lidar_cluster_detection/msg/detail/shape__type_support_c.cpp.o\x1b[0m\n'}
+[6.950081] (lidar_cluster_detection) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lidar_cluster_detection/msg/detail/detected_object__type_support_c.cpp.o\x1b[0m\n'}
+[6.950200] (lidar_cluster_detection) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lidar_cluster_detection/msg/detail/detected_objects__type_support_c.cpp.o\x1b[0m\n'}
+[6.950312] (lidar_cluster_detection) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lidar_cluster_detection/msg/detail/detected_object_with_feature__type_support_c.cpp.o\x1b[0m\n'}
+[6.950736] (lidar_cluster_detection) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lidar_cluster_detection/msg/detail/detected_objects_with_feature__type_support_c.cpp.o\x1b[0m\n'}
+[6.950894] (lidar_cluster_detection) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lidar_cluster_detection/msg/detail/tracked_object__type_support_c.cpp.o\x1b[0m\n'}
+[6.951036] (lidar_cluster_detection) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lidar_cluster_detection/msg/detail/predicted_path__type_support_c.cpp.o\x1b[0m\n'}
+[6.951499] (lidar_cluster_detection) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lidar_cluster_detection/msg/detail/predicted_object__type_support_c.cpp.o\x1b[0m\n'}
+[6.951634] (lidar_cluster_detection) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lidar_cluster_detection/msg/detail/predicted_objects__type_support_c.cpp.o\x1b[0m\n'}
+[6.956706] (lidar_cluster_detection) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lidar_cluster_detection/msg/detail/tracked_objects__type_support_c.cpp.o\x1b[0m\n'}
+[7.013666] (-) TimerEvent: {}
+[7.114008] (-) TimerEvent: {}
+[7.214393] (-) TimerEvent: {}
+[7.315087] (-) TimerEvent: {}
+[7.336168] (lidar_cluster_detection) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX shared library liblidar_cluster_detection__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[7.395047] (lidar_cluster_detection) StdoutLine: {'line': b'[ 75%] Built target lidar_cluster_detection__rosidl_typesupport_fastrtps_c\n'}
+[7.401836] (lidar_cluster_detection) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target lidar_cluster_detection\x1b[0m\n'}
+[7.411278] (lidar_cluster_detection) StdoutLine: {'line': b'[ 75%] Built target lidar_cluster_detection\n'}
+[7.415190] (-) TimerEvent: {}
+[7.426164] (lidar_cluster_detection) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target lidar_cluster_detection_lib\x1b[0m\n'}
+[7.427598] (lidar_cluster_detection) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target lidar_cluster_detection__py\x1b[0m\n'}
+[7.451620] (lidar_cluster_detection) StdoutLine: {'line': b'[ 76%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[7.515286] (-) TimerEvent: {}
+[7.576164] (lidar_cluster_detection) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection_lib.dir/src/euclidean_cluster.cpp.o\x1b[0m\n'}
+[7.576328] (lidar_cluster_detection) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection_lib.dir/src/voxel_grid_based_euclidean_cluster.cpp.o\x1b[0m\n'}
+[7.576434] (lidar_cluster_detection) StdoutLine: {'line': b'[ 79%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection_lib.dir/src/shape_estimator.cpp.o\x1b[0m\n'}
+[7.576545] (lidar_cluster_detection) StdoutLine: {'line': b'[ 79%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection_lib.dir/src/utils.cpp.o\x1b[0m\n'}
+[7.576985] (lidar_cluster_detection) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection_lib.dir/src/ground_segmentation.cpp.o\x1b[0m\n'}
+[7.578026] (lidar_cluster_detection) StdoutLine: {'line': b'[ 81%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection_lib.dir/src/simple_tracker.cpp.o\x1b[0m\n'}
+[7.578210] (lidar_cluster_detection) StdoutLine: {'line': b'[ 81%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection_lib.dir/src/simple_predictor.cpp.o\x1b[0m\n'}
+[7.579409] (lidar_cluster_detection) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection_lib.dir/src/pointcloud_preprocessor.cpp.o\x1b[0m\n'}
+[7.615375] (-) TimerEvent: {}
+[7.715679] (-) TimerEvent: {}
+[7.815994] (-) TimerEvent: {}
+[7.916303] (-) TimerEvent: {}
+[8.016593] (-) TimerEvent: {}
+[8.116894] (-) TimerEvent: {}
+[8.217200] (-) TimerEvent: {}
+[8.317514] (-) TimerEvent: {}
+[8.417818] (-) TimerEvent: {}
+[8.518148] (-) TimerEvent: {}
+[8.618486] (-) TimerEvent: {}
+[8.718832] (-) TimerEvent: {}
+[8.819099] (-) TimerEvent: {}
+[8.919365] (-) TimerEvent: {}
+[9.019839] (-) TimerEvent: {}
+[9.108744] (lidar_cluster_detection) StdoutLine: {'line': b'[ 82%] Built target lidar_cluster_detection__py\n'}
+[9.119958] (-) TimerEvent: {}
+[9.123367] (lidar_cluster_detection) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target lidar_cluster_detection__python\x1b[0m\n'}
+[9.178809] (lidar_cluster_detection) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__python.dir/rosidl_generator_py/lidar_cluster_detection/msg/_object_classification_s.c.o\x1b[0m\n'}
+[9.179769] (lidar_cluster_detection) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__python.dir/rosidl_generator_py/lidar_cluster_detection/msg/_shape_s.c.o\x1b[0m\n'}
+[9.185015] (lidar_cluster_detection) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__python.dir/rosidl_generator_py/lidar_cluster_detection/msg/_detected_objects_s.c.o\x1b[0m\n'}
+[9.186132] (lidar_cluster_detection) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__python.dir/rosidl_generator_py/lidar_cluster_detection/msg/_detected_object_s.c.o\x1b[0m\n'}
+[9.220070] (-) TimerEvent: {}
+[9.297096] (lidar_cluster_detection) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__python.dir/rosidl_generator_py/lidar_cluster_detection/msg/_detected_object_with_feature_s.c.o\x1b[0m\n'}
+[9.310173] (lidar_cluster_detection) StdoutLine: {'line': b'[ 86%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__python.dir/rosidl_generator_py/lidar_cluster_detection/msg/_detected_objects_with_feature_s.c.o\x1b[0m\n'}
+[9.320181] (-) TimerEvent: {}
+[9.326198] (lidar_cluster_detection) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__python.dir/rosidl_generator_py/lidar_cluster_detection/msg/_tracked_object_s.c.o\x1b[0m\n'}
+[9.386735] (lidar_cluster_detection) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__python.dir/rosidl_generator_py/lidar_cluster_detection/msg/_tracked_objects_s.c.o\x1b[0m\n'}
+[9.417751] (lidar_cluster_detection) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__python.dir/rosidl_generator_py/lidar_cluster_detection/msg/_predicted_path_s.c.o\x1b[0m\n'}
+[9.420274] (-) TimerEvent: {}
+[9.436120] (lidar_cluster_detection) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__python.dir/rosidl_generator_py/lidar_cluster_detection/msg/_predicted_object_s.c.o\x1b[0m\n'}
+[9.472034] (lidar_cluster_detection) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__python.dir/rosidl_generator_py/lidar_cluster_detection/msg/_predicted_objects_s.c.o\x1b[0m\n'}
+[9.520389] (-) TimerEvent: {}
+[9.598304] (lidar_cluster_detection) StdoutLine: {'line': b'[ 91%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/lidar_cluster_detection/liblidar_cluster_detection__python.so\x1b[0m\n'}
+[9.620513] (-) TimerEvent: {}
+[9.663682] (lidar_cluster_detection) StdoutLine: {'line': b'[ 91%] Built target lidar_cluster_detection__python\n'}
+[9.675524] (lidar_cluster_detection) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target lidar_cluster_detection__rosidl_typesupport_fastrtps_c__pyext\x1b[0m\n'}
+[9.675751] (lidar_cluster_detection) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target lidar_cluster_detection__rosidl_typesupport_introspection_c__pyext\x1b[0m\n'}
+[9.675848] (lidar_cluster_detection) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target lidar_cluster_detection__rosidl_typesupport_c__pyext\x1b[0m\n'}
+[9.707865] (lidar_cluster_detection) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/lidar_cluster_detection/_lidar_cluster_detection_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[9.711903] (lidar_cluster_detection) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/lidar_cluster_detection/_lidar_cluster_detection_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[9.714900] (lidar_cluster_detection) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/lidar_cluster_detection/_lidar_cluster_detection_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[9.720625] (-) TimerEvent: {}
+[9.821204] (-) TimerEvent: {}
+[9.862990] (lidar_cluster_detection) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking CXX shared library rosidl_generator_py/lidar_cluster_detection/lidar_cluster_detection_s__rosidl_typesupport_fastrtps_c.cpython-38-x86_64-linux-gnu.so\x1b[0m\n'}
+[9.865074] (lidar_cluster_detection) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/lidar_cluster_detection/lidar_cluster_detection_s__rosidl_typesupport_introspection_c.cpython-38-x86_64-linux-gnu.so\x1b[0m\n'}
+[9.891931] (lidar_cluster_detection) StdoutLine: {'line': b'[ 95%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/lidar_cluster_detection/lidar_cluster_detection_s__rosidl_typesupport_c.cpython-38-x86_64-linux-gnu.so\x1b[0m\n'}
+[9.911992] (lidar_cluster_detection) StdoutLine: {'line': b'[ 95%] Built target lidar_cluster_detection__rosidl_typesupport_introspection_c__pyext\n'}
+[9.921312] (-) TimerEvent: {}
+[9.935245] (lidar_cluster_detection) StdoutLine: {'line': b'[ 95%] Built target lidar_cluster_detection__rosidl_typesupport_c__pyext\n'}
+[9.949167] (lidar_cluster_detection) StdoutLine: {'line': b'[ 95%] Built target lidar_cluster_detection__rosidl_typesupport_fastrtps_c__pyext\n'}
+[10.021421] (-) TimerEvent: {}
+[10.121726] (-) TimerEvent: {}
+[10.222046] (-) TimerEvent: {}
+[10.322387] (-) TimerEvent: {}
+[10.422727] (-) TimerEvent: {}
+[10.523062] (-) TimerEvent: {}
+[10.623388] (-) TimerEvent: {}
+[10.723737] (-) TimerEvent: {}
+[10.824093] (-) TimerEvent: {}
+[10.924448] (-) TimerEvent: {}
+[11.024810] (-) TimerEvent: {}
+[11.125175] (-) TimerEvent: {}
+[11.225493] (-) TimerEvent: {}
+[11.325837] (-) TimerEvent: {}
+[11.426227] (-) TimerEvent: {}
+[11.526590] (-) TimerEvent: {}
+[11.626948] (-) TimerEvent: {}
+[11.727316] (-) TimerEvent: {}
+[11.827688] (-) TimerEvent: {}
+[11.928048] (-) TimerEvent: {}
+[12.028409] (-) TimerEvent: {}
+[12.128744] (-) TimerEvent: {}
+[12.229086] (-) TimerEvent: {}
+[12.329421] (-) TimerEvent: {}
+[12.429765] (-) TimerEvent: {}
+[12.530141] (-) TimerEvent: {}
+[12.630489] (-) TimerEvent: {}
+[12.730840] (-) TimerEvent: {}
+[12.831176] (-) TimerEvent: {}
+[12.931517] (-) TimerEvent: {}
+[13.031859] (-) TimerEvent: {}
+[13.132207] (-) TimerEvent: {}
+[13.232559] (-) TimerEvent: {}
+[13.332916] (-) TimerEvent: {}
+[13.433258] (-) TimerEvent: {}
+[13.533588] (-) TimerEvent: {}
+[13.633925] (-) TimerEvent: {}
+[13.734254] (-) TimerEvent: {}
+[13.834587] (-) TimerEvent: {}
+[13.934846] (-) TimerEvent: {}
+[14.035107] (-) TimerEvent: {}
+[14.135356] (-) TimerEvent: {}
+[14.235673] (-) TimerEvent: {}
+[14.335974] (-) TimerEvent: {}
+[14.436271] (-) TimerEvent: {}
+[14.536578] (-) TimerEvent: {}
+[14.636939] (-) TimerEvent: {}
+[14.737318] (-) TimerEvent: {}
+[14.837721] (-) TimerEvent: {}
+[14.938068] (-) TimerEvent: {}
+[15.038414] (-) TimerEvent: {}
+[15.138702] (-) TimerEvent: {}
+[15.238977] (-) TimerEvent: {}
+[15.339277] (-) TimerEvent: {}
+[15.439631] (-) TimerEvent: {}
+[15.539957] (-) TimerEvent: {}
+[15.640277] (-) TimerEvent: {}
+[15.740583] (-) TimerEvent: {}
+[15.840887] (-) TimerEvent: {}
+[15.941171] (-) TimerEvent: {}
+[16.041432] (-) TimerEvent: {}
+[16.141737] (-) TimerEvent: {}
+[16.242043] (-) TimerEvent: {}
+[16.342335] (-) TimerEvent: {}
+[16.442601] (-) TimerEvent: {}
+[16.542881] (-) TimerEvent: {}
+[16.643149] (-) TimerEvent: {}
+[16.743401] (-) TimerEvent: {}
+[16.843671] (-) TimerEvent: {}
+[16.943972] (-) TimerEvent: {}
+[17.044249] (-) TimerEvent: {}
+[17.144509] (-) TimerEvent: {}
+[17.244818] (-) TimerEvent: {}
+[17.345124] (-) TimerEvent: {}
+[17.445422] (-) TimerEvent: {}
+[17.545724] (-) TimerEvent: {}
+[17.646039] (-) TimerEvent: {}
+[17.746333] (-) TimerEvent: {}
+[17.846626] (-) TimerEvent: {}
+[17.947008] (-) TimerEvent: {}
+[18.047349] (-) TimerEvent: {}
+[18.144505] (lidar_cluster_detection) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking CXX shared library liblidar_cluster_detection_lib.so\x1b[0m\n'}
+[18.147458] (-) TimerEvent: {}
+[18.247684] (-) TimerEvent: {}
+[18.347998] (-) TimerEvent: {}
+[18.448297] (-) TimerEvent: {}
+[18.548599] (-) TimerEvent: {}
+[18.648933] (-) TimerEvent: {}
+[18.749278] (-) TimerEvent: {}
+[18.849613] (-) TimerEvent: {}
+[18.949955] (-) TimerEvent: {}
+[19.050327] (-) TimerEvent: {}
+[19.150678] (-) TimerEvent: {}
+[19.227886] (lidar_cluster_detection) StdoutLine: {'line': b'[ 96%] Built target lidar_cluster_detection_lib\n'}
+[19.234685] (lidar_cluster_detection) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target lidar_cluster_detection_node_core\x1b[0m\n'}
+[19.250769] (-) TimerEvent: {}
+[19.284233] (lidar_cluster_detection) StdoutLine: {'line': b'[ 97%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection_node_core.dir/src/cluster_detection_node.cpp.o\x1b[0m\n'}
+[19.350878] (-) TimerEvent: {}
+[19.451138] (-) TimerEvent: {}
+[19.551366] (-) TimerEvent: {}
+[19.651643] (-) TimerEvent: {}
+[19.751889] (-) TimerEvent: {}
+[19.852158] (-) TimerEvent: {}
+[19.952452] (-) TimerEvent: {}
+[20.052704] (-) TimerEvent: {}
+[20.152958] (-) TimerEvent: {}
+[20.253237] (-) TimerEvent: {}
+[20.353525] (-) TimerEvent: {}
+[20.453830] (-) TimerEvent: {}
+[20.554071] (-) TimerEvent: {}
+[20.654325] (-) TimerEvent: {}
+[20.754635] (-) TimerEvent: {}
+[20.854944] (-) TimerEvent: {}
+[20.955246] (-) TimerEvent: {}
+[21.055562] (-) TimerEvent: {}
+[21.155867] (-) TimerEvent: {}
+[21.256170] (-) TimerEvent: {}
+[21.356472] (-) TimerEvent: {}
+[21.456823] (-) TimerEvent: {}
+[21.557205] (-) TimerEvent: {}
+[21.657454] (-) TimerEvent: {}
+[21.757734] (-) TimerEvent: {}
+[21.857991] (-) TimerEvent: {}
+[21.958238] (-) TimerEvent: {}
+[22.058495] (-) TimerEvent: {}
+[22.158729] (-) TimerEvent: {}
+[22.258993] (-) TimerEvent: {}
+[22.359314] (-) TimerEvent: {}
+[22.459593] (-) TimerEvent: {}
+[22.559881] (-) TimerEvent: {}
+[22.660159] (-) TimerEvent: {}
+[22.760421] (-) TimerEvent: {}
+[22.860691] (-) TimerEvent: {}
+[22.960969] (-) TimerEvent: {}
+[23.061242] (-) TimerEvent: {}
+[23.161520] (-) TimerEvent: {}
+[23.261791] (-) TimerEvent: {}
+[23.362084] (-) TimerEvent: {}
+[23.462330] (-) TimerEvent: {}
+[23.562630] (-) TimerEvent: {}
+[23.662890] (-) TimerEvent: {}
+[23.763134] (-) TimerEvent: {}
+[23.863418] (-) TimerEvent: {}
+[23.963692] (-) TimerEvent: {}
+[24.063963] (-) TimerEvent: {}
+[24.164284] (-) TimerEvent: {}
+[24.264635] (-) TimerEvent: {}
+[24.364891] (-) TimerEvent: {}
+[24.465195] (-) TimerEvent: {}
+[24.565466] (-) TimerEvent: {}
+[24.665771] (-) TimerEvent: {}
+[24.766071] (-) TimerEvent: {}
+[24.866359] (-) TimerEvent: {}
+[24.966624] (-) TimerEvent: {}
+[25.066896] (-) TimerEvent: {}
+[25.167200] (-) TimerEvent: {}
+[25.267476] (-) TimerEvent: {}
+[25.367742] (-) TimerEvent: {}
+[25.468000] (-) TimerEvent: {}
+[25.568255] (-) TimerEvent: {}
+[25.668536] (-) TimerEvent: {}
+[25.768822] (-) TimerEvent: {}
+[25.869091] (-) TimerEvent: {}
+[25.969357] (-) TimerEvent: {}
+[26.069615] (-) TimerEvent: {}
+[26.169839] (-) TimerEvent: {}
+[26.270092] (-) TimerEvent: {}
+[26.370357] (-) TimerEvent: {}
+[26.470618] (-) TimerEvent: {}
+[26.570879] (-) TimerEvent: {}
+[26.671120] (-) TimerEvent: {}
+[26.771387] (-) TimerEvent: {}
+[26.871642] (-) TimerEvent: {}
+[26.971912] (-) TimerEvent: {}
+[27.072232] (-) TimerEvent: {}
+[27.172469] (-) TimerEvent: {}
+[27.272787] (-) TimerEvent: {}
+[27.373122] (-) TimerEvent: {}
+[27.438044] (lidar_cluster_detection) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking CXX shared library liblidar_cluster_detection_node_core.so\x1b[0m\n'}
+[27.473250] (-) TimerEvent: {}
+[27.573533] (-) TimerEvent: {}
+[27.673827] (-) TimerEvent: {}
+[27.774116] (-) TimerEvent: {}
+[27.874419] (-) TimerEvent: {}
+[27.974719] (-) TimerEvent: {}
+[28.019639] (lidar_cluster_detection) StdoutLine: {'line': b'[ 97%] Built target lidar_cluster_detection_node_core\n'}
+[28.026658] (lidar_cluster_detection) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target lidar_cluster_detection_perception_node_core\x1b[0m\n'}
+[28.074841] (-) TimerEvent: {}
+[28.081826] (lidar_cluster_detection) StdoutLine: {'line': b'[ 98%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection_perception_node_core.dir/src/lidar_perception_node.cpp.o\x1b[0m\n'}
+[28.174981] (-) TimerEvent: {}
+[28.275252] (-) TimerEvent: {}
+[28.375505] (-) TimerEvent: {}
+[28.475785] (-) TimerEvent: {}
+[28.576067] (-) TimerEvent: {}
+[28.676336] (-) TimerEvent: {}
+[28.776615] (-) TimerEvent: {}
+[28.876888] (-) TimerEvent: {}
+[28.977176] (-) TimerEvent: {}
+[29.077453] (-) TimerEvent: {}
+[29.177735] (-) TimerEvent: {}
+[29.278068] (-) TimerEvent: {}
+[29.378307] (-) TimerEvent: {}
+[29.478600] (-) TimerEvent: {}
+[29.578885] (-) TimerEvent: {}
+[29.679162] (-) TimerEvent: {}
+[29.779454] (-) TimerEvent: {}
+[29.879750] (-) TimerEvent: {}
+[29.980040] (-) TimerEvent: {}
+[30.080333] (-) TimerEvent: {}
+[30.180609] (-) TimerEvent: {}
+[30.280895] (-) TimerEvent: {}
+[30.381250] (-) TimerEvent: {}
+[30.481568] (-) TimerEvent: {}
+[30.581845] (-) TimerEvent: {}
+[30.682092] (-) TimerEvent: {}
+[30.782369] (-) TimerEvent: {}
+[30.882656] (-) TimerEvent: {}
+[30.982953] (-) TimerEvent: {}
+[31.083232] (-) TimerEvent: {}
+[31.183506] (-) TimerEvent: {}
+[31.283743] (-) TimerEvent: {}
+[31.383960] (-) TimerEvent: {}
+[31.484239] (-) TimerEvent: {}
+[31.584486] (-) TimerEvent: {}
+[31.684762] (-) TimerEvent: {}
+[31.785065] (-) TimerEvent: {}
+[31.885339] (-) TimerEvent: {}
+[31.985611] (-) TimerEvent: {}
+[32.085876] (-) TimerEvent: {}
+[32.186154] (-) TimerEvent: {}
+[32.286424] (-) TimerEvent: {}
+[32.386698] (-) TimerEvent: {}
+[32.486983] (-) TimerEvent: {}
+[32.587271] (-) TimerEvent: {}
+[32.687563] (-) TimerEvent: {}
+[32.787855] (-) TimerEvent: {}
+[32.888134] (-) TimerEvent: {}
+[32.988422] (-) TimerEvent: {}
+[33.088745] (-) TimerEvent: {}
+[33.189066] (-) TimerEvent: {}
+[33.289383] (-) TimerEvent: {}
+[33.389629] (-) TimerEvent: {}
+[33.489876] (-) TimerEvent: {}
+[33.590087] (-) TimerEvent: {}
+[33.690342] (-) TimerEvent: {}
+[33.790591] (-) TimerEvent: {}
+[33.890854] (-) TimerEvent: {}
+[33.991101] (-) TimerEvent: {}
+[34.091405] (-) TimerEvent: {}
+[34.191628] (-) TimerEvent: {}
+[34.291885] (-) TimerEvent: {}
+[34.392169] (-) TimerEvent: {}
+[34.492482] (-) TimerEvent: {}
+[34.592807] (-) TimerEvent: {}
+[34.693089] (-) TimerEvent: {}
+[34.793366] (-) TimerEvent: {}
+[34.893653] (-) TimerEvent: {}
+[34.993952] (-) TimerEvent: {}
+[35.094190] (-) TimerEvent: {}
+[35.194439] (-) TimerEvent: {}
+[35.294711] (-) TimerEvent: {}
+[35.394972] (-) TimerEvent: {}
+[35.495257] (-) TimerEvent: {}
+[35.595538] (-) TimerEvent: {}
+[35.695813] (-) TimerEvent: {}
+[35.796096] (-) TimerEvent: {}
+[35.896375] (-) TimerEvent: {}
+[35.996670] (-) TimerEvent: {}
+[36.096953] (-) TimerEvent: {}
+[36.197280] (-) TimerEvent: {}
+[36.297603] (-) TimerEvent: {}
+[36.397906] (-) TimerEvent: {}
+[36.498150] (-) TimerEvent: {}
+[36.598458] (-) TimerEvent: {}
+[36.698734] (-) TimerEvent: {}
+[36.799015] (-) TimerEvent: {}
+[36.899303] (-) TimerEvent: {}
+[36.999560] (-) TimerEvent: {}
+[37.099853] (-) TimerEvent: {}
+[37.200141] (-) TimerEvent: {}
+[37.300425] (-) TimerEvent: {}
+[37.400697] (-) TimerEvent: {}
+[37.500974] (-) TimerEvent: {}
+[37.601249] (-) TimerEvent: {}
+[37.701541] (-) TimerEvent: {}
+[37.801809] (-) TimerEvent: {}
+[37.902077] (-) TimerEvent: {}
+[38.002332] (-) TimerEvent: {}
+[38.102595] (-) TimerEvent: {}
+[38.202852] (-) TimerEvent: {}
+[38.303121] (-) TimerEvent: {}
+[38.403383] (-) TimerEvent: {}
+[38.503621] (-) TimerEvent: {}
+[38.603898] (-) TimerEvent: {}
+[38.704148] (-) TimerEvent: {}
+[38.804387] (-) TimerEvent: {}
+[38.904655] (-) TimerEvent: {}
+[39.004923] (-) TimerEvent: {}
+[39.105166] (-) TimerEvent: {}
+[39.205446] (-) TimerEvent: {}
+[39.305691] (-) TimerEvent: {}
+[39.405980] (-) TimerEvent: {}
+[39.506327] (-) TimerEvent: {}
+[39.606648] (-) TimerEvent: {}
+[39.706971] (-) TimerEvent: {}
+[39.734243] (lidar_cluster_detection) StdoutLine: {'line': b'[ 99%] \x1b[32m\x1b[1mLinking CXX shared library liblidar_cluster_detection_perception_node_core.so\x1b[0m\n'}
+[39.807099] (-) TimerEvent: {}
+[39.907356] (-) TimerEvent: {}
+[40.007650] (-) TimerEvent: {}
+[40.107930] (-) TimerEvent: {}
+[40.208226] (-) TimerEvent: {}
+[40.308534] (-) TimerEvent: {}
+[40.408823] (-) TimerEvent: {}
+[40.409791] (lidar_cluster_detection) StdoutLine: {'line': b'[ 99%] Built target lidar_cluster_detection_perception_node_core\n'}
+[40.417166] (lidar_cluster_detection) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target lidar_cluster_detection_visualization_node_core\x1b[0m\n'}
+[40.448101] (lidar_cluster_detection) StdoutLine: {'line': b'[100%] \x1b[32mBuilding CXX object CMakeFiles/lidar_cluster_detection_visualization_node_core.dir/src/visualization_node.cpp.o\x1b[0m\n'}
+[40.508929] (-) TimerEvent: {}
+[40.609219] (-) TimerEvent: {}
+[40.709508] (-) TimerEvent: {}
+[40.809790] (-) TimerEvent: {}
+[40.910040] (-) TimerEvent: {}
+[41.010274] (-) TimerEvent: {}
+[41.110575] (-) TimerEvent: {}
+[41.210822] (-) TimerEvent: {}
+[41.311104] (-) TimerEvent: {}
+[41.411364] (-) TimerEvent: {}
+[41.511657] (-) TimerEvent: {}
+[41.611901] (-) TimerEvent: {}
+[41.712177] (-) TimerEvent: {}
+[41.812430] (-) TimerEvent: {}
+[41.912700] (-) TimerEvent: {}
+[42.012962] (-) TimerEvent: {}
+[42.113249] (-) TimerEvent: {}
+[42.213541] (-) TimerEvent: {}
+[42.313789] (-) TimerEvent: {}
+[42.414132] (-) TimerEvent: {}
+[42.514407] (-) TimerEvent: {}
+[42.614650] (-) TimerEvent: {}
+[42.714912] (-) TimerEvent: {}
+[42.815194] (-) TimerEvent: {}
+[42.915482] (-) TimerEvent: {}
+[43.015753] (-) TimerEvent: {}
+[43.116023] (-) TimerEvent: {}
+[43.216300] (-) TimerEvent: {}
+[43.316577] (-) TimerEvent: {}
+[43.416836] (-) TimerEvent: {}
+[43.517081] (-) TimerEvent: {}
+[43.617354] (-) TimerEvent: {}
+[43.717624] (-) TimerEvent: {}
+[43.817895] (-) TimerEvent: {}
+[43.918125] (-) TimerEvent: {}
+[44.018370] (-) TimerEvent: {}
+[44.118641] (-) TimerEvent: {}
+[44.218898] (-) TimerEvent: {}
+[44.319161] (-) TimerEvent: {}
+[44.419422] (-) TimerEvent: {}
+[44.519685] (-) TimerEvent: {}
+[44.619956] (-) TimerEvent: {}
+[44.720185] (-) TimerEvent: {}
+[44.820439] (-) TimerEvent: {}
+[44.920667] (-) TimerEvent: {}
+[45.020938] (-) TimerEvent: {}
+[45.121194] (-) TimerEvent: {}
+[45.221501] (-) TimerEvent: {}
+[45.255326] (lidar_cluster_detection) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared library liblidar_cluster_detection_visualization_node_core.so\x1b[0m\n'}
+[45.321627] (-) TimerEvent: {}
+[45.421903] (-) TimerEvent: {}
+[45.522150] (-) TimerEvent: {}
+[45.622433] (-) TimerEvent: {}
+[45.722674] (-) TimerEvent: {}
+[45.724514] (lidar_cluster_detection) StdoutLine: {'line': b'[100%] Built target lidar_cluster_detection_visualization_node_core\n'}
+[45.732590] (lidar_cluster_detection) CommandEnded: {'returncode': 0}
+[45.733189] (lidar_cluster_detection) JobProgress: {'identifier': 'lidar_cluster_detection', 'progress': 'install'}
+[45.741504] (lidar_cluster_detection) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection'], 'cwd': '/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('C_INCLUDE_PATH', '/usr/local/cuda-11.6/include:'), ('LANGUAGE', 'zh_CN:zh:en_US:en'), ('USER', 'wudi'), ('LC_TIME', 'zh_CN.UTF-8'), ('SSH_AGENT_PID', '2123'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib:/opt/ros/galactic/opt/yaml_cpp_vendor/lib:/opt/ros/galactic/opt/rviz_ogre_vendor/lib:/opt/ros/galactic/lib/x86_64-linux-gnu:/opt/ros/galactic/lib:/usr/local/cuda-11.6/lib64:/usr/local/cuda-11.6/lib64:/usr/local/cuda/extras/CPUTI/lib64:/home/wudi/TensorRT-8.5.1.7/lib:/home/wudi/TensorRT-8.5.1.7/'), ('HOME', '/home/wudi'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('CONDA_SHLVL', '0'), ('TERM_PROGRAM_VERSION', '1.87.2'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/wudi/.nvm/versions/node/v22.21.1/bin'), ('NVM_INC', '/home/wudi/.nvm/versions/node/v22.21.1/include/node'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2021'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3634'), ('NVM_DIR', '/home/wudi/.nvm'), ('CPLUS_INCLUDE_PATH', '/usr/local/cuda-11.6/include:'), ('MANDATORY_PATH', '/usr/share/gconf/ubuntu.mandatory.path'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/wudi/autoware_lidar_detect/install'), ('ROS_DISTRO', 'galactic'), ('LOGNAME', 'wudi'), ('JOURNAL_STREAM', '8:50086'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('DEFAULTS_PATH', '/usr/share/gconf/ubuntu.default.path'), ('USERNAME', 'wudi'), ('ANTHROPIC_BASE_URL', 'https://pmpjfbhq.cn-nb1.rainapp.top'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/wudi/.nvm/versions/node/v22.21.1/bin:/opt/ros/galactic/bin:/home/wudi/anaconda3/condabin:/home/wudi/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/wudi/.local/bin:/usr/local/cuda-11.6/lib64:/usr/local/cuda/extras/CPUTI/lib64:/usr/local/cuda-11.6/bin:/usr/local/cuda-11.6/bin:/home/wudi/.local/bin:/home/wudi/TensorRT-8.5.1.7/bin'), ('SESSION_MANAGER', 'local/wudi3060ti:@/tmp/.ICE-unix/2151,unix/wudi3060ti:/tmp/.ICE-unix/2151'), ('INVOCATION_ID', '55be0c0dadee4915945ddd1c96564795'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('TensorRT_Lib', '/home/wudi/TensorRT-8.5.1.7/lib'), ('DISPLAY', ':1'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3a05eb2362.sock'), ('TERM_PROGRAM', 'vscode'), ('TensorRT_Inc', '/home/wudi/TensorRT-8.5.1.7/include'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection:/opt/ros/galactic'), ('CONDA_PYTHON_EXE', '/home/wudi/anaconda3/bin/python'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('ANTHROPIC_AUTH_TOKEN', 'sk-FAzk1Kh4tbdXJor24ETYvjebNVScgKcuyL2dXQX0V3pa2NIg'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection'), ('CUDA_HOME', '/usr/local/cuda-11.6'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/wudi/anaconda3/bin/conda'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages:/opt/ros/galactic/lib/python3.8/site-packages::/home/wudi/python_files/end2end/carla915/PythonAPI:/home/wudi/python_files/end2end/carla915/PythonAPI/carla:/home/wudi/python_files/end2end/carla915/PythonAPI/carla/dist/carla-0.9.15-py3.7-linux-x86_64.egg'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CUDA_PATH', '/usr/local/cuda-11.6'), ('CMAKE_PREFIX_PATH', '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection:/opt/ros/galactic')]), 'shell': False}
+[45.747583] (lidar_cluster_detection) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[45.747786] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/ament_index/resource_index/rosidl_interfaces/lidar_cluster_detection\n'}
+[45.747897] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection\n'}
+[45.747982] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg\n'}
+[45.748061] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/tracked_object.h\n'}
+[45.748141] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/predicted_objects.h\n'}
+[45.748217] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detected_objects_with_feature.h\n'}
+[45.748290] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detected_objects.h\n'}
+[45.748359] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/object_classification.h\n'}
+[45.748438] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/shape.h\n'}
+[45.748517] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detected_object.h\n'}
+[45.748601] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/predicted_path.h\n'}
+[45.748679] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/rosidl_generator_c__visibility_control.h\n'}
+[45.748751] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/predicted_object.h\n'}
+[45.748824] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detected_object_with_feature.h\n'}
+[45.748897] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail\n'}
+[45.748971] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object_with_feature__functions.c\n'}
+[45.749043] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_object__functions.c\n'}
+[45.749117] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/shape__functions.c\n'}
+[45.749188] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/shape__functions.h\n'}
+[45.749251] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects_with_feature__struct.h\n'}
+[45.749324] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_objects__struct.h\n'}
+[45.749397] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects__functions.h\n'}
+[45.749469] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/object_classification__struct.h\n'}
+[45.749539] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_object__type_support.h\n'}
+[45.749605] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects__type_support.h\n'}
+[45.749679] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects__struct.h\n'}
+[45.749760] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects_with_feature__functions.c\n'}
+[45.749842] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object_with_feature__struct.h\n'}
+[45.749947] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects_with_feature__functions.h\n'}
+[45.750043] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/object_classification__type_support.h\n'}
+[45.750127] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_object__type_support.h\n'}
+[45.750200] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_path__type_support.h\n'}
+[45.750268] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object__functions.h\n'}
+[45.750345] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object__struct.h\n'}
+[45.750387] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/object_classification__functions.h\n'}
+[45.750430] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_objects__type_support.h\n'}
+[45.750469] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_objects__type_support.h\n'}
+[45.750508] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects_with_feature__type_support.h\n'}
+[45.750546] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_path__functions.h\n'}
+[45.750583] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_object__functions.h\n'}
+[45.750621] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object_with_feature__functions.h\n'}
+[45.750659] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects__functions.c\n'}
+[45.750697] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_object__functions.h\n'}
+[45.750734] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_path__functions.c\n'}
+[45.750781] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/shape__struct.h\n'}
+[45.750840] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_objects__struct.h\n'}
+[45.750879] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/object_classification__functions.c\n'}
+[45.750917] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_objects__functions.h\n'}
+[45.750955] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_objects__functions.h\n'}
+[45.750993] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_object__struct.h\n'}
+[45.751052] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_objects__functions.c\n'}
+[45.751102] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object__type_support.h\n'}
+[45.751141] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_objects__functions.c\n'}
+[45.751200] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object__functions.c\n'}
+[45.751237] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_path__struct.h\n'}
+[45.751273] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/shape__type_support.h\n'}
+[45.751312] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object_with_feature__type_support.h\n'}
+[45.751375] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_object__struct.h\n'}
+[45.751414] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_object__functions.c\n'}
+[45.751452] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/tracked_objects.h\n'}
+[45.751488] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/environment/library_path.sh\n'}
+[45.751525] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/environment/library_path.dsv\n'}
+[45.751562] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_generator_c.so\n'}
+[45.751600] (lidar_cluster_detection) StdoutLine: {'line': b'-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_generator_c.so" to ""\n'}
+[45.751637] (lidar_cluster_detection) StdoutLine: {'line': b'-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection\n'}
+[45.751675] (lidar_cluster_detection) StdoutLine: {'line': b'-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg\n'}
+[45.751712] (lidar_cluster_detection) StdoutLine: {'line': b'-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail\n'}
+[45.751749] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object__rosidl_typesupport_fastrtps_c.h\n'}
+[45.751786] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/shape__rosidl_typesupport_fastrtps_c.h\n'}
+[45.751824] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_objects__rosidl_typesupport_fastrtps_c.h\n'}
+[45.751861] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/object_classification__rosidl_typesupport_fastrtps_c.h\n'}
+[45.751899] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_object__rosidl_typesupport_fastrtps_c.h\n'}
+[45.751937] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_objects__rosidl_typesupport_fastrtps_c.h\n'}
+[45.751992] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_path__rosidl_typesupport_fastrtps_c.h\n'}
+[45.752031] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object_with_feature__rosidl_typesupport_fastrtps_c.h\n'}
+[45.752127] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects__rosidl_typesupport_fastrtps_c.h\n'}
+[45.752168] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_object__rosidl_typesupport_fastrtps_c.h\n'}
+[45.752219] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects_with_feature__rosidl_typesupport_fastrtps_c.h\n'}
+[45.752258] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[45.752294] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_typesupport_fastrtps_c.so\n'}
+[45.752330] (lidar_cluster_detection) StdoutLine: {'line': b'-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[45.752366] (lidar_cluster_detection) StdoutLine: {'line': b'-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection\n'}
+[45.752402] (lidar_cluster_detection) StdoutLine: {'line': b'-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg\n'}
+[45.752448] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[45.752485] (lidar_cluster_detection) StdoutLine: {'line': b'-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail\n'}
+[45.752525] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_object__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[45.752569] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_objects__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[45.752617] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/shape__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[45.752660] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[45.752702] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object_with_feature__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[45.752743] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[45.752833] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/dds_fastrtps\n'}
+[45.752884] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_path__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[45.752927] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/object_classification__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[45.752968] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_objects__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[45.753008] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects_with_feature__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[45.753049] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_object__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[45.753088] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.so\n'}
+[45.753129] (lidar_cluster_detection) StdoutLine: {'line': b'-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[45.753182] (lidar_cluster_detection) StdoutLine: {'line': b'-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection\n'}
+[45.753224] (lidar_cluster_detection) StdoutLine: {'line': b'-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg\n'}
+[45.753265] (lidar_cluster_detection) StdoutLine: {'line': b'-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail\n'}
+[45.753306] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_objects__rosidl_typesupport_introspection_c.h\n'}
+[45.753345] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object_with_feature__type_support.c\n'}
+[45.753385] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects_with_feature__type_support.c\n'}
+[45.753425] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_path__rosidl_typesupport_introspection_c.h\n'}
+[45.753465] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object_with_feature__rosidl_typesupport_introspection_c.h\n'}
+[45.753506] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_objects__rosidl_typesupport_introspection_c.h\n'}
+[45.753546] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects__type_support.c\n'}
+[45.753616] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects__rosidl_typesupport_introspection_c.h\n'}
+[45.753694] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object__type_support.c\n'}
+[45.753747] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_object__rosidl_typesupport_introspection_c.h\n'}
+[45.753785] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_objects__type_support.c\n'}
+[45.753821] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_object__rosidl_typesupport_introspection_c.h\n'}
+[45.753856] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/shape__rosidl_typesupport_introspection_c.h\n'}
+[45.753892] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object__rosidl_typesupport_introspection_c.h\n'}
+[45.753928] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects_with_feature__rosidl_typesupport_introspection_c.h\n'}
+[45.753972] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/object_classification__rosidl_typesupport_introspection_c.h\n'}
+[45.754017] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/object_classification__type_support.c\n'}
+[45.754057] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_object__type_support.c\n'}
+[45.754095] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_object__type_support.c\n'}
+[45.754133] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_path__type_support.c\n'}
+[45.754172] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/shape__type_support.c\n'}
+[45.754240] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_objects__type_support.c\n'}
+[45.754292] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[45.754333] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_typesupport_introspection_c.so\n'}
+[45.754393] (lidar_cluster_detection) StdoutLine: {'line': b'-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_typesupport_introspection_c.so" to ""\n'}
+[45.754452] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_typesupport_c.so\n'}
+[45.754494] (lidar_cluster_detection) StdoutLine: {'line': b'-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_typesupport_c.so" to ""\n'}
+[45.754537] (lidar_cluster_detection) StdoutLine: {'line': b'-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection\n'}
+[45.754577] (lidar_cluster_detection) StdoutLine: {'line': b'-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg\n'}
+[45.754616] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/object_classification.hpp\n'}
+[45.754656] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detected_objects_with_feature.hpp\n'}
+[45.754696] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detected_objects.hpp\n'}
+[45.754737] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/tracked_objects.hpp\n'}
+[45.754777] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/tracked_object.hpp\n'}
+[45.754831] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/predicted_objects.hpp\n'}
+[45.754914] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/shape.hpp\n'}
+[45.754966] (lidar_cluster_detection) StdoutLine: {'line': b'-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail\n'}
+[45.755008] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_objects__struct.hpp\n'}
+[45.755067] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object_with_feature__builder.hpp\n'}
+[45.755110] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_objects__struct.hpp\n'}
+[45.755150] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_object__traits.hpp\n'}
+[45.755191] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_object__struct.hpp\n'}
+[45.755231] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects__traits.hpp\n'}
+[45.755271] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_object__builder.hpp\n'}
+[45.755352] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_objects__traits.hpp\n'}
+[45.755393] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_object__struct.hpp\n'}
+[45.755434] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/object_classification__struct.hpp\n'}
+[45.755483] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects_with_feature__traits.hpp\n'}
+[45.755526] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects_with_feature__builder.hpp\n'}
+[45.755567] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_object__traits.hpp\n'}
+[45.755606] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects__struct.hpp\n'}
+[45.755647] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/shape__builder.hpp\n'}
+[45.755687] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object__struct.hpp\n'}
+[45.755727] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_objects__builder.hpp\n'}
+[45.755768] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects_with_feature__struct.hpp\n'}
+[45.755808] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects__builder.hpp\n'}
+[45.755848] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_path__builder.hpp\n'}
+[45.755887] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object__builder.hpp\n'}
+[45.755952] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/object_classification__builder.hpp\n'}
+[45.755995] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_path__traits.hpp\n'}
+[45.756093] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object__traits.hpp\n'}
+[45.756157] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_objects__traits.hpp\n'}
+[45.756197] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_path__struct.hpp\n'}
+[45.756249] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object_with_feature__traits.hpp\n'}
+[45.756288] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_objects__builder.hpp\n'}
+[45.756327] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/object_classification__traits.hpp\n'}
+[45.756365] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/shape__traits.hpp\n'}
+[45.756404] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_object__builder.hpp\n'}
+[45.756442] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/shape__struct.hpp\n'}
+[45.756479] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object_with_feature__struct.hpp\n'}
+[45.756517] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detected_object.hpp\n'}
+[45.756555] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detected_object_with_feature.hpp\n'}
+[45.756605] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/predicted_object.hpp\n'}
+[45.756646] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/predicted_path.hpp\n'}
+[45.756683] (lidar_cluster_detection) StdoutLine: {'line': b'-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection\n'}
+[45.756721] (lidar_cluster_detection) StdoutLine: {'line': b'-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg\n'}
+[45.756758] (lidar_cluster_detection) StdoutLine: {'line': b'-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail\n'}
+[45.756796] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_objects__type_support.cpp\n'}
+[45.756834] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object__rosidl_typesupport_introspection_cpp.hpp\n'}
+[45.756871] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects_with_feature__rosidl_typesupport_introspection_cpp.hpp\n'}
+[45.756945] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_object__type_support.cpp\n'}
+[45.756987] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/object_classification__rosidl_typesupport_introspection_cpp.hpp\n'}
+[45.757070] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object__type_support.cpp\n'}
+[45.757110] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_path__rosidl_typesupport_introspection_cpp.hpp\n'}
+[45.757147] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/shape__type_support.cpp\n'}
+[45.757186] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_objects__rosidl_typesupport_introspection_cpp.hpp\n'}
+[45.757224] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/shape__rosidl_typesupport_introspection_cpp.hpp\n'}
+[45.757263] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object_with_feature__rosidl_typesupport_introspection_cpp.hpp\n'}
+[45.757315] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects__type_support.cpp\n'}
+[45.757355] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_object__rosidl_typesupport_introspection_cpp.hpp\n'}
+[45.757393] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects__rosidl_typesupport_introspection_cpp.hpp\n'}
+[45.757428] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_objects__type_support.cpp\n'}
+[45.757464] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_path__type_support.cpp\n'}
+[45.757505] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects_with_feature__type_support.cpp\n'}
+[45.757542] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_object__rosidl_typesupport_introspection_cpp.hpp\n'}
+[45.757579] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/object_classification__type_support.cpp\n'}
+[45.757634] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_object__type_support.cpp\n'}
+[45.757673] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object_with_feature__type_support.cpp\n'}
+[45.757709] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_objects__rosidl_typesupport_introspection_cpp.hpp\n'}
+[45.757747] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_typesupport_introspection_cpp.so\n'}
+[45.757782] (lidar_cluster_detection) StdoutLine: {'line': b'-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[45.757817] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_typesupport_cpp.so\n'}
+[45.757869] (lidar_cluster_detection) StdoutLine: {'line': b'-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_typesupport_cpp.so" to ""\n'}
+[45.757924] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/environment/pythonpath.sh\n'}
+[45.757982] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/environment/pythonpath.dsv\n'}
+[45.758073] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/__init__.py\n'}
+[45.779248] (lidar_cluster_detection) StdoutLine: {'line': b"Compiling '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/__init__.py'...\n"}
+[45.781634] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg\n'}
+[45.781747] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_predicted_object_s.c\n'}
+[45.781829] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_predicted_path.py\n'}
+[45.781896] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_tracked_object.py\n'}
+[45.781942] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_object_classification_s.c\n'}
+[45.782020] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_detected_objects.py\n'}
+[45.782086] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_predicted_objects.py\n'}
+[45.782131] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_detected_object_with_feature_s.c\n'}
+[45.782195] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_detected_objects_with_feature_s.c\n'}
+[45.782249] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_detected_object_s.c\n'}
+[45.782293] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_detected_objects_with_feature.py\n'}
+[45.782364] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_detected_object_with_feature.py\n'}
+[45.782420] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/__init__.py\n'}
+[45.782464] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_detected_objects_s.c\n'}
+[45.782519] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_predicted_objects_s.c\n'}
+[45.782560] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_shape_s.c\n'}
+[45.782598] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_tracked_object_s.c\n'}
+[45.782636] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_shape.py\n'}
+[45.782673] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_predicted_path_s.c\n'}
+[45.782727] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_detected_object.py\n'}
+[45.782794] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_tracked_objects_s.c\n'}
+[45.782837] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_tracked_objects.py\n'}
+[45.782880] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_predicted_object.py\n'}
+[45.782916] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_object_classification.py\n'}
+[45.782998] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/lidar_cluster_detection_s__rosidl_typesupport_fastrtps_c.cpython-38-x86_64-linux-gnu.so\n'}
+[45.783363] (lidar_cluster_detection) StdoutLine: {'line': b'-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/lidar_cluster_detection_s__rosidl_typesupport_fastrtps_c.cpython-38-x86_64-linux-gnu.so" to ""\n'}
+[45.783497] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/lidar_cluster_detection_s__rosidl_typesupport_introspection_c.cpython-38-x86_64-linux-gnu.so\n'}
+[45.783879] (lidar_cluster_detection) StdoutLine: {'line': b'-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/lidar_cluster_detection_s__rosidl_typesupport_introspection_c.cpython-38-x86_64-linux-gnu.so" to ""\n'}
+[45.784034] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/lidar_cluster_detection_s__rosidl_typesupport_c.cpython-38-x86_64-linux-gnu.so\n'}
+[45.784342] (lidar_cluster_detection) StdoutLine: {'line': b'-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/lidar_cluster_detection_s__rosidl_typesupport_c.cpython-38-x86_64-linux-gnu.so" to ""\n'}
+[45.784420] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__python.so\n'}
+[45.784596] (lidar_cluster_detection) StdoutLine: {'line': b'-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__python.so" to ""\n'}
+[45.784657] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/ObjectClassification.idl\n'}
+[45.784731] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/Shape.idl\n'}
+[45.784807] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/DetectedObject.idl\n'}
+[45.784873] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/DetectedObjects.idl\n'}
+[45.784944] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/DetectedObjectWithFeature.idl\n'}
+[45.785014] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/DetectedObjectsWithFeature.idl\n'}
+[45.785084] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/TrackedObject.idl\n'}
+[45.785150] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/TrackedObjects.idl\n'}
+[45.785222] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/PredictedPath.idl\n'}
+[45.785291] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/PredictedObject.idl\n'}
+[45.785360] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/PredictedObjects.idl\n'}
+[45.785426] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/ObjectClassification.msg\n'}
+[45.785498] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/Shape.msg\n'}
+[45.785566] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/DetectedObject.msg\n'}
+[45.785636] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/DetectedObjects.msg\n'}
+[45.785701] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/DetectedObjectWithFeature.msg\n'}
+[45.785774] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/DetectedObjectsWithFeature.msg\n'}
+[45.785842] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/TrackedObject.msg\n'}
+[45.785913] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/TrackedObjects.msg\n'}
+[45.785981] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/PredictedPath.msg\n'}
+[45.786064] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/PredictedObject.msg\n'}
+[45.786133] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/PredictedObjects.msg\n'}
+[45.786252] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/lidar_cluster_detection/cluster_detection_node\n'}
+[45.786517] (lidar_cluster_detection) StdoutLine: {'line': b'-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/lidar_cluster_detection/cluster_detection_node" to ""\n'}
+[45.786579] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/lidar_cluster_detection/lidar_perception_node\n'}
+[45.786844] (lidar_cluster_detection) StdoutLine: {'line': b'-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/lidar_cluster_detection/lidar_perception_node" to ""\n'}
+[45.786903] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/lidar_cluster_detection/visualization_node\n'}
+[45.787160] (lidar_cluster_detection) StdoutLine: {'line': b'-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/lidar_cluster_detection/visualization_node" to ""\n'}
+[45.787218] (lidar_cluster_detection) StdoutLine: {'line': b'-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include\n'}
+[45.787269] (lidar_cluster_detection) StdoutLine: {'line': b'-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection\n'}
+[45.787308] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/ground_segmentation.hpp\n'}
+[45.787359] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/voxel_grid_based_euclidean_cluster.hpp\n'}
+[45.787428] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/shape_estimator.hpp\n'}
+[45.787484] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/utils.hpp\n'}
+[45.787525] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/pointcloud_preprocessor.hpp\n'}
+[45.787563] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/euclidean_cluster.hpp\n'}
+[45.787600] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/simple_predictor.hpp\n'}
+[45.787656] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/simple_tracker.hpp\n'}
+[45.787691] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/euclidean_cluster_interface.hpp\n'}
+[45.787728] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection_lib.so\n'}
+[45.789525] (lidar_cluster_detection) StdoutLine: {'line': b'-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection_lib.so" to ""\n'}
+[45.789584] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection_node_core.so\n'}
+[45.792757] (lidar_cluster_detection) StdoutLine: {'line': b'-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection_node_core.so" to ""\n'}
+[45.792815] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection_perception_node_core.so\n'}
+[45.797027] (lidar_cluster_detection) StdoutLine: {'line': b'-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection_perception_node_core.so" to ""\n'}
+[45.797114] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection_visualization_node_core.so\n'}
+[45.800125] (lidar_cluster_detection) StdoutLine: {'line': b'-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection_visualization_node_core.so" to ""\n'}
+[45.800204] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/launch\n'}
+[45.800247] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/launch/complete_pipeline.launch.py\n'}
+[45.800442] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/launch/__pycache__\n'}
+[45.800505] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/launch/__pycache__/full_perception.launch.cpython-39.pyc\n'}
+[45.800711] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/launch/visualization.launch.py\n'}
+[45.800894] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/launch/cluster_detection.launch.py\n'}
+[45.801044] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/launch/full_perception.launch.py\n'}
+[45.801294] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/config\n'}
+[45.801357] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/config/voxel_grid_clustering.param.yaml\n'}
+[45.801546] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/config/standard_clustering.param.yaml\n'}
+[45.801786] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/config/full_perception_standard.param.yaml\n'}
+[45.801839] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/config/complete_pipeline.param.yaml\n'}
+[45.801890] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/config/full_perception_voxel_grid.param.yaml\n'}
+[45.802179] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/rviz\n'}
+[45.802247] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/rviz/default.rviz\n'}
+[45.802483] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/ament_index/resource_index/package_run_dependencies/lidar_cluster_detection\n'}
+[45.802734] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/ament_index/resource_index/parent_prefix_path/lidar_cluster_detection\n'}
+[45.802813] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/environment/ament_prefix_path.sh\n'}
+[45.802892] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/environment/ament_prefix_path.dsv\n'}
+[45.802967] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/environment/path.sh\n'}
+[45.803042] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/environment/path.dsv\n'}
+[45.803113] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/local_setup.bash\n'}
+[45.803187] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/local_setup.sh\n'}
+[45.803261] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/local_setup.zsh\n'}
+[45.803335] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/local_setup.dsv\n'}
+[45.803403] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/package.dsv\n'}
+[45.803701] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/ament_index/resource_index/packages/lidar_cluster_detection\n'}
+[45.804062] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/lidar_cluster_detection__rosidl_generator_cExport.cmake\n'}
+[45.804138] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/lidar_cluster_detection__rosidl_generator_cExport-noconfig.cmake\n'}
+[45.804255] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/lidar_cluster_detection__rosidl_typesupport_introspection_cExport.cmake\n'}
+[45.804342] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/lidar_cluster_detection__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[45.804452] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/lidar_cluster_detection__rosidl_typesupport_cExport.cmake\n'}
+[45.804540] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/lidar_cluster_detection__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[45.804644] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/lidar_cluster_detection__rosidl_generator_cppExport.cmake\n'}
+[45.804761] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/lidar_cluster_detection__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[45.804842] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/lidar_cluster_detection__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[45.804953] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/lidar_cluster_detection__rosidl_typesupport_cppExport.cmake\n'}
+[45.805029] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/lidar_cluster_detection__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[45.805342] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/ament_index/resource_index/rclcpp_components/lidar_cluster_detection\n'}
+[45.805422] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/rosidl_cmake-extras.cmake\n'}
+[45.805501] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[45.805576] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[45.805654] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[45.805729] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[45.805805] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[45.805875] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[45.805953] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/lidar_cluster_detectionConfig.cmake\n'}
+[45.806020] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/lidar_cluster_detectionConfig-version.cmake\n'}
+[45.806081] (lidar_cluster_detection) StdoutLine: {'line': b'-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/package.xml\n'}
+[45.807645] (lidar_cluster_detection) CommandEnded: {'returncode': 0}
+[45.822675] (lidar_cluster_detection) JobEnded: {'identifier': 'lidar_cluster_detection', 'rc': 0}
+[45.822935] (-) TimerEvent: {}
+[45.823220] (-) EventReactorShutdown: {}

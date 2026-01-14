@@ -1,0 +1,32 @@
+/**:
+  ros__parameters:
+    # Pipeline control
+    clustering_method: "standard"  # "standard" or "voxel_grid"
+    enable_ground_segmentation: true
+    enable_shape_estimation: true
+    publish_debug_topics: true
+
+    # Ground segmentation parameters
+    ground_segmentation:
+      radial_divider_angle_deg: 1.0
+      global_slope_max_angle_deg: 10.0
+      local_slope_max_angle_deg: 13.0
+      non_ground_height_threshold: 0.20
+      detection_range_z_max: 2.5
+      grid_size_m: 0.1
+      min_distance: 1
+      max_distance: 10.0
+
+    # Clustering parameters
+    clustering:
+      use_height: false
+      min_cluster_size: 10
+      max_cluster_size: 1000
+      tolerance: 0.7
+
+    # Shape estimation parameters
+    shape_estimation:
+      use_corrector: false
+      use_filter: false
+      min_size: 0.3
+      max_size: 20.0

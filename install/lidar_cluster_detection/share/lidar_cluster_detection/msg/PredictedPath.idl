@@ -1,0 +1,20 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from lidar_cluster_detection/msg/PredictedPath.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Duration.idl"
+#include "geometry_msgs/msg/Pose.idl"
+
+module lidar_cluster_detection {
+  module msg {
+    @verbatim (language="comment", text=
+      " Predicted path")
+    struct PredictedPath {
+      sequence<geometry_msgs::msg::Pose> path;
+
+      float confidence;
+
+      builtin_interfaces::msg::Duration time_step;
+    };
+  };
+};

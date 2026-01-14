@@ -1,0 +1,11 @@
+from lidar_cluster_detection.msg._detected_object import DetectedObject  # noqa: F401
+from lidar_cluster_detection.msg._detected_object_with_feature import DetectedObjectWithFeature  # noqa: F401
+from lidar_cluster_detection.msg._detected_objects import DetectedObjects  # noqa: F401
+from lidar_cluster_detection.msg._detected_objects_with_feature import DetectedObjectsWithFeature  # noqa: F401
+from lidar_cluster_detection.msg._object_classification import ObjectClassification  # noqa: F401
+from lidar_cluster_detection.msg._predicted_object import PredictedObject  # noqa: F401
+from lidar_cluster_detection.msg._predicted_objects import PredictedObjects  # noqa: F401
+from lidar_cluster_detection.msg._predicted_path import PredictedPath  # noqa: F401
+from lidar_cluster_detection.msg._shape import Shape  # noqa: F401
+from lidar_cluster_detection.msg._tracked_object import TrackedObject  # noqa: F401
+from lidar_cluster_detection.msg._tracked_objects import TrackedObjects  # noqa: F401

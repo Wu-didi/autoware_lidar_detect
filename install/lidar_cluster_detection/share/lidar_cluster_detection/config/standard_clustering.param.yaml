@@ -1,0 +1,10 @@
+/**:
+  ros__parameters:
+    # Clustering method: "standard" or "voxel_grid"
+    clustering_method: "standard"
+
+    # Common parameters
+    use_height: false          # Use 3D clustering (true) or 2D clustering (false)
+    min_cluster_size: 10       # Minimum number of points in a cluster
+    max_cluster_size: 1000     # Maximum number of points in a cluster
+    tolerance: 0.7             # Clustering distance threshold (meters)

@@ -1,0 +1,276 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22
+					]
+				},
+				{
+					"build" : "lidar_cluster_detection__py",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection/lidar_cluster_detection__py",
+					"targetIndexes" : 
+					[
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "lidar_cluster_detection",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "cluster_detection_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-cluster_detection_node-d547c0af8b9413088015.json",
+					"name" : "cluster_detection_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidar_cluster_detection::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidar_cluster_detection-929ee5eca32ee887c8f4.json",
+					"name" : "lidar_cluster_detection",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidar_cluster_detection__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidar_cluster_detection__cpp-65b1f6c6b052b5bed651.json",
+					"name" : "lidar_cluster_detection__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "lidar_cluster_detection__py::@e770b418b5e70e7cc6ef",
+					"jsonFile" : "target-lidar_cluster_detection__py-3855b1e53df307139122.json",
+					"name" : "lidar_cluster_detection__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidar_cluster_detection__python::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidar_cluster_detection__python-939812cc45d09858125f.json",
+					"name" : "lidar_cluster_detection__python",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidar_cluster_detection__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidar_cluster_detection__rosidl_generator_c-05468ac57ef3232b1f0b.json",
+					"name" : "lidar_cluster_detection__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidar_cluster_detection__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidar_cluster_detection__rosidl_typesupport_c-17c0c578ee68c92cb6f1.json",
+					"name" : "lidar_cluster_detection__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidar_cluster_detection__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidar_cluster_detection__rosidl_typesupport_c__pyext-38d552e2e538c187c8a4.json",
+					"name" : "lidar_cluster_detection__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidar_cluster_detection__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidar_cluster_detection__rosidl_typesupport_cpp-79000cd266dd6b4cd2ae.json",
+					"name" : "lidar_cluster_detection__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidar_cluster_detection__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidar_cluster_detection__rosidl_typesupport_fastrtps_c-ec1e473a3c9369549117.json",
+					"name" : "lidar_cluster_detection__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidar_cluster_detection__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidar_cluster_detection__rosidl_typesupport_fastrtps_c__pyext-b1f77f92880fde558d1a.json",
+					"name" : "lidar_cluster_detection__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp-93047c67604212572464.json",
+					"name" : "lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidar_cluster_detection__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidar_cluster_detection__rosidl_typesupport_introspection_c-b741b83ff654f525748b.json",
+					"name" : "lidar_cluster_detection__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidar_cluster_detection__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidar_cluster_detection__rosidl_typesupport_introspection_c__pyext-0fa4a0624d6c093115f6.json",
+					"name" : "lidar_cluster_detection__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidar_cluster_detection__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidar_cluster_detection__rosidl_typesupport_introspection_cpp-10968116ffa1b7d37159.json",
+					"name" : "lidar_cluster_detection__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidar_cluster_detection_lib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidar_cluster_detection_lib-40677ae2c4d2dbe201e6.json",
+					"name" : "lidar_cluster_detection_lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidar_cluster_detection_node_core::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidar_cluster_detection_node_core-d6ceb4e66cfa67185bcf.json",
+					"name" : "lidar_cluster_detection_node_core",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidar_cluster_detection_perception_node_core::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidar_cluster_detection_perception_node_core-5b1930a9c74ea97e15e3.json",
+					"name" : "lidar_cluster_detection_perception_node_core",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidar_cluster_detection_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidar_cluster_detection_uninstall-6c0366741488fa155ba6.json",
+					"name" : "lidar_cluster_detection_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidar_cluster_detection_visualization_node_core::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidar_cluster_detection_visualization_node_core-7f0bf2ef2013cc7002ad.json",
+					"name" : "lidar_cluster_detection_visualization_node_core",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidar_perception_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidar_perception_node-b33b84ab6a385bdb7ec9.json",
+					"name" : "lidar_perception_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-bbb393db4ef59e1fe95e.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "visualization_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-visualization_node-c920cc557d7777233078.json",
+					"name" : "visualization_node",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection",
+		"source" : "/home/wudi/autoware_lidar_detect/lidar_cluster_detection"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 0
+	}
+}

@@ -1,0 +1,32 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from lidar_cluster_detection/msg/PredictedObject.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/PoseWithCovariance.idl"
+#include "geometry_msgs/msg/TwistWithCovariance.idl"
+#include "lidar_cluster_detection/msg/ObjectClassification.idl"
+#include "lidar_cluster_detection/msg/PredictedPath.idl"
+#include "lidar_cluster_detection/msg/Shape.idl"
+#include "unique_identifier_msgs/msg/UUID.idl"
+
+module lidar_cluster_detection {
+  module msg {
+    @verbatim (language="comment", text=
+      " A predicted object")
+    struct PredictedObject {
+      unique_identifier_msgs::msg::UUID object_id;
+
+      float existence_probability;
+
+      sequence<lidar_cluster_detection::msg::ObjectClassification> classification;
+
+      geometry_msgs::msg::PoseWithCovariance kinematics_pose_with_covariance;
+
+      geometry_msgs::msg::TwistWithCovariance kinematics_twist_with_covariance;
+
+      sequence<lidar_cluster_detection::msg::PredictedPath> kinematics_predicted_paths;
+
+      lidar_cluster_detection::msg::Shape shape;
+    };
+  };
+};

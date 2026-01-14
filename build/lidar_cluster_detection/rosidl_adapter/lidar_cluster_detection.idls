@@ -1,0 +1,11 @@
+/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection/rosidl_adapter/lidar_cluster_detection:msg/ObjectClassification.idl
+/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection/rosidl_adapter/lidar_cluster_detection:msg/Shape.idl
+/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection/rosidl_adapter/lidar_cluster_detection:msg/DetectedObject.idl
+/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection/rosidl_adapter/lidar_cluster_detection:msg/DetectedObjects.idl
+/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection/rosidl_adapter/lidar_cluster_detection:msg/DetectedObjectWithFeature.idl
+/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection/rosidl_adapter/lidar_cluster_detection:msg/DetectedObjectsWithFeature.idl
+/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection/rosidl_adapter/lidar_cluster_detection:msg/TrackedObject.idl
+/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection/rosidl_adapter/lidar_cluster_detection:msg/TrackedObjects.idl
+/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection/rosidl_adapter/lidar_cluster_detection:msg/PredictedPath.idl
+/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection/rosidl_adapter/lidar_cluster_detection:msg/PredictedObject.idl
+/home/wudi/autoware_lidar_detect/build/lidar_cluster_detection/rosidl_adapter/lidar_cluster_detection:msg/PredictedObjects.idl

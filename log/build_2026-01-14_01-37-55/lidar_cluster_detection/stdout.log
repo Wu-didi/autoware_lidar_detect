@@ -1,0 +1,680 @@
+-- The C compiler identification is GNU 9.4.0
+-- The CXX compiler identification is GNU 9.4.0
+-- Check for working C compiler: /usr/bin/cc
+-- Check for working C compiler: /usr/bin/cc -- works
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Check for working CXX compiler: /usr/bin/c++
+-- Check for working CXX compiler: /usr/bin/c++ -- works
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake_auto: 1.1.6 (/opt/ros/galactic/share/ament_cmake_auto/cmake)
+-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Found rosidl_default_generators: 1.1.1 (/opt/ros/galactic/share/rosidl_default_generators/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Found rosidl_adapter: 2.2.3 (/opt/ros/galactic/share/rosidl_adapter/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+-- Found FastRTPS: /opt/ros/galactic/include  
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 3.3.1 (/opt/ros/galactic/share/rmw_implementation_cmake/cmake)
+-- Found rmw_cyclonedds_cpp: 0.22.6 (/opt/ros/galactic/share/rmw_cyclonedds_cpp/cmake)
+-- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - found
+-- Found Threads: TRUE  
+-- Checking for module 'eigen3'
+--   Found eigen3, version 3.3.7
+-- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+-- Eigen found (include: /usr/include/eigen3, version: 3.3.7)
+-- Found Boost: /usr/include (found suitable version "1.71.0", minimum required is "1.55.0") found components: system filesystem date_time iostreams regex 
+-- Checking for module 'flann'
+--   Found flann, version 1.9.1
+-- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+-- The imported target "vtkParseOGLExt" references the file
+   "/usr/bin/vtkParseOGLExt-7.1"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- The imported target "vtkRenderingPythonTkWidgets" references the file
+   "/usr/lib/x86_64-linux-gnu/libvtkRenderingPythonTkWidgets.so"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- The imported target "vtk" references the file
+   "/usr/bin/vtk"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- The imported target "pvtk" references the file
+   "/usr/bin/pvtk"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- Checking for module 'libusb-1.0'
+--   Found libusb-1.0, version 1.0.23
+-- Found USB_10: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+-- Found OpenNI: /usr/lib/libOpenNI.so  
+-- OpenNI found (include: /usr/include/ni, lib: /usr/lib/libOpenNI.so)
+-- Found OpenNI2: /usr/lib/libOpenNI2.so  
+-- OpenNI2 found (include: /usr/include/openni2, lib: /usr/lib/libOpenNI2.so)
+-- Found libusb-1.0: /usr/include  
+-- OpenNI found (include: /usr/include/ni, lib: /usr/lib/libOpenNI.so)
+-- OpenNI2 found (include: /usr/include/openni2, lib: /usr/lib/libOpenNI2.so)
+-- Found Qhull: optimized;/usr/lib/x86_64-linux-gnu/libqhull.so;debug;/usr/lib/x86_64-linux-gnu/libqhull.so  
+-- QHULL found (include: /usr/include, lib: optimized;/usr/lib/x86_64-linux-gnu/libqhull.so;debug;/usr/lib/x86_64-linux-gnu/libqhull.so)
+-- OpenNI found (include: /usr/include/ni, lib: /usr/lib/libOpenNI.so)
+-- looking for PCL_COMMON
+-- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+-- looking for PCL_KDTREE
+-- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+-- looking for PCL_OCTREE
+-- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+-- looking for PCL_SEARCH
+-- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+-- looking for PCL_SAMPLE_CONSENSUS
+-- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+-- looking for PCL_FILTERS
+-- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+-- looking for PCL_2D
+-- Found PCL_2D: /usr/include/pcl-1.10  
+-- looking for PCL_GEOMETRY
+-- Found PCL_GEOMETRY: /usr/include/pcl-1.10  
+-- looking for PCL_IO
+-- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+-- looking for PCL_FEATURES
+-- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+-- looking for PCL_ML
+-- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+-- looking for PCL_SEGMENTATION
+-- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+-- looking for PCL_VISUALIZATION
+-- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+-- looking for PCL_SURFACE
+-- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+-- looking for PCL_REGISTRATION
+-- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+-- looking for PCL_KEYPOINTS
+-- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+-- looking for PCL_TRACKING
+-- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+-- looking for PCL_RECOGNITION
+-- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+-- looking for PCL_STEREO
+-- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+-- looking for PCL_APPS
+-- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+-- looking for PCL_IN_HAND_SCANNER
+-- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.10  
+-- looking for PCL_POINT_CLOUD_EDITOR
+-- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.10  
+-- looking for PCL_OUTOFCORE
+-- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+-- looking for PCL_PEOPLE
+-- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+-- Found PCL: pcl_common;pcl_kdtree;pcl_octree;pcl_search;pcl_sample_consensus;pcl_filters;pcl_io;pcl_features;pcl_ml;pcl_segmentation;pcl_visualization;pcl_surface;pcl_registration;pcl_keypoints;pcl_tracking;pcl_recognition;pcl_stereo;pcl_apps;pcl_outofcore;pcl_people;/usr/lib/x86_64-linux-gnu/libboost_system.so;/usr/lib/x86_64-linux-gnu/libboost_filesystem.so;/usr/lib/x86_64-linux-gnu/libboost_date_time.so;/usr/lib/x86_64-linux-gnu/libboost_iostreams.so;/usr/lib/x86_64-linux-gnu/libboost_regex.so;optimized;/usr/lib/x86_64-linux-gnu/libqhull.so;debug;/usr/lib/x86_64-linux-gnu/libqhull.so;/usr/lib/libOpenNI.so;/usr/lib/libOpenNI2.so;vtkChartsCore;vtkCommonColor;vtkCommonCore;vtksys;vtkCommonDataModel;vtkCommonMath;vtkCommonMisc;vtkCommonSystem;vtkCommonTransforms;vtkCommonExecutionModel;vtkFiltersGeneral;vtkCommonComputationalGeometry;vtkFiltersCore;vtkInfovisCore;vtkFiltersExtraction;vtkFiltersStatistics;vtkImagingFourier;vtkImagingCore;vtkalglib;vtkRenderingContext2D;vtkRenderingCore;vtkFiltersGeometry;vtkFiltersSources;vtkRenderingFreeType;/usr/lib/x86_64-linux-gnu/libfreetype.so;/usr/lib/x86_64-linux-gnu/libz.so;vtkFiltersModeling;vtkImagingSources;vtkInteractionStyle;vtkInteractionWidgets;vtkFiltersHybrid;vtkImagingColor;vtkImagingGeneral;vtkImagingHybrid;vtkIOImage;vtkDICOMParser;vtkmetaio;/usr/lib/x86_64-linux-gnu/libjpeg.so;/usr/lib/x86_64-linux-gnu/libpng.so;/usr/lib/x86_64-linux-gnu/libtiff.so;vtkRenderingAnnotation;vtkRenderingVolume;vtkIOXML;vtkIOCore;vtkIOXMLParser;/usr/lib/x86_64-linux-gnu/libexpat.so;vtkIOGeometry;vtkIOLegacy;vtkIOPLY;vtkRenderingLOD;vtkViewsContext2D;vtkViewsCore;vtkRenderingContextOpenGL2;vtkRenderingOpenGL2;FLANN::FLANN  
+-- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") 
+-- Found ament_cmake_ros: 0.9.2 (/opt/ros/galactic/share/ament_cmake_ros/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3.5") 
+-- Found python_cmake_module: 0.8.1 (/opt/ros/galactic/share/python_cmake_module/cmake)
+-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.8.so (found suitable version "3.8.10", minimum required is "3.5") 
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.8
+-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.8.so
+-- Found PythonExtra: .so  
+-- Found ament_lint_auto: 0.10.7 (/opt/ros/galactic/share/ament_lint_auto/cmake)
+-- Added test 'copyright' to check source files copyright and LICENSE
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: /home/wudi/autoware_lidar_detect/lidar_cluster_detection/include;$<BUILD_INTERFACE:/home/wudi/autoware_lidar_detect/lidar_cluster_detection/include>
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'cpplint' to check C / C++ code against the Google style
+-- Configured cpplint exclude dirs and/or files: 
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the style conventions in PEP 257
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/wudi/autoware_lidar_detect/build/lidar_cluster_detection
+[  0%] [34m[1mGenerating C code for ROS interfaces[0m
+[35m[1mScanning dependencies of target visualization_node[0m
+[35m[1mScanning dependencies of target cluster_detection_node[0m
+[35m[1mScanning dependencies of target lidar_perception_node[0m
+[35m[1mScanning dependencies of target lidar_cluster_detection__cpp[0m
+[  1%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[  1%] [32mBuilding CXX object CMakeFiles/cluster_detection_node.dir/rclcpp_components/node_main_cluster_detection_node.cpp.o[0m
+[  3%] [32mBuilding CXX object CMakeFiles/lidar_perception_node.dir/rclcpp_components/node_main_lidar_perception_node.cpp.o[0m
+[  3%] [32mBuilding CXX object CMakeFiles/visualization_node.dir/rclcpp_components/node_main_visualization_node.cpp.o[0m
+[35m[1mScanning dependencies of target lidar_cluster_detection__rosidl_generator_c[0m
+[  4%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_generator_c.dir/rosidl_generator_c/lidar_cluster_detection/msg/detail/object_classification__functions.c.o[0m
+[  5%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_generator_c.dir/rosidl_generator_c/lidar_cluster_detection/msg/detail/detected_object__functions.c.o[0m
+[  6%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_generator_c.dir/rosidl_generator_c/lidar_cluster_detection/msg/detail/shape__functions.c.o[0m
+[  6%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_generator_c.dir/rosidl_generator_c/lidar_cluster_detection/msg/detail/detected_objects__functions.c.o[0m
+[  7%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_generator_c.dir/rosidl_generator_c/lidar_cluster_detection/msg/detail/detected_object_with_feature__functions.c.o[0m
+[  8%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_generator_c.dir/rosidl_generator_c/lidar_cluster_detection/msg/detail/tracked_objects__functions.c.o[0m
+[  9%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_generator_c.dir/rosidl_generator_c/lidar_cluster_detection/msg/detail/tracked_object__functions.c.o[0m
+[  9%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_generator_c.dir/rosidl_generator_c/lidar_cluster_detection/msg/detail/detected_objects_with_feature__functions.c.o[0m
+[  9%] Built target lidar_cluster_detection__cpp
+[ 10%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[ 11%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_generator_c.dir/rosidl_generator_c/lidar_cluster_detection/msg/detail/predicted_path__functions.c.o[0m
+[ 12%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_generator_c.dir/rosidl_generator_c/lidar_cluster_detection/msg/detail/predicted_object__functions.c.o[0m
+[ 13%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_generator_c.dir/rosidl_generator_c/lidar_cluster_detection/msg/detail/predicted_objects__functions.c.o[0m
+[ 14%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[ 15%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[ 15%] [32m[1mLinking C shared library liblidar_cluster_detection__rosidl_generator_c.so[0m
+[ 15%] Built target lidar_cluster_detection__rosidl_generator_c
+[ 17%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[ 17%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[35m[1mScanning dependencies of target lidar_cluster_detection__rosidl_typesupport_introspection_cpp[0m
+[35m[1mScanning dependencies of target lidar_cluster_detection__rosidl_typesupport_cpp[0m
+[ 19%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lidar_cluster_detection/msg/detail/shape__type_support.cpp.o[0m
+[ 19%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lidar_cluster_detection/msg/detail/detected_object__type_support.cpp.o[0m
+[ 19%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lidar_cluster_detection/msg/detail/object_classification__type_support.cpp.o[0m
+[ 20%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lidar_cluster_detection/msg/detail/detected_objects__type_support.cpp.o[0m
+[ 21%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lidar_cluster_detection/msg/detail/detected_object_with_feature__type_support.cpp.o[0m
+[ 21%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lidar_cluster_detection/msg/object_classification__type_support.cpp.o[0m
+[35m[1mScanning dependencies of target lidar_cluster_detection__rosidl_typesupport_c[0m
+[ 22%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_c.dir/rosidl_typesupport_c/lidar_cluster_detection/msg/object_classification__type_support.cpp.o[0m
+[ 23%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_c.dir/rosidl_typesupport_c/lidar_cluster_detection/msg/shape__type_support.cpp.o[0m
+[ 24%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lidar_cluster_detection/msg/detail/detected_objects_with_feature__type_support.cpp.o[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_c.dir/rosidl_typesupport_c/lidar_cluster_detection/msg/detected_object__type_support.cpp.o[0m
+[ 26%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lidar_cluster_detection/msg/shape__type_support.cpp.o[0m
+[ 26%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_c.dir/rosidl_typesupport_c/lidar_cluster_detection/msg/detected_objects__type_support.cpp.o[0m
+[ 26%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lidar_cluster_detection/msg/detail/tracked_object__type_support.cpp.o[0m
+[ 27%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lidar_cluster_detection/msg/detail/tracked_objects__type_support.cpp.o[0m
+[ 28%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_c.dir/rosidl_typesupport_c/lidar_cluster_detection/msg/detected_object_with_feature__type_support.cpp.o[0m
+[ 29%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lidar_cluster_detection/msg/detail/predicted_path__type_support.cpp.o[0m
+[35m[1mScanning dependencies of target lidar_cluster_detection__rosidl_typesupport_introspection_c[0m
+[ 30%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lidar_cluster_detection/msg/detail/predicted_object__type_support.cpp.o[0m
+[35m[1mScanning dependencies of target lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp[0m
+[ 31%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_c.dir/rosidl_typesupport_c/lidar_cluster_detection/msg/detected_objects_with_feature__type_support.cpp.o[0m
+[ 32%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lidar_cluster_detection/msg/detail/dds_fastrtps/object_classification__type_support.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_c.dir/rosidl_typesupport_c/lidar_cluster_detection/msg/tracked_object__type_support.cpp.o[0m
+[ 33%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lidar_cluster_detection/msg/detail/object_classification__type_support.c.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_c.dir/rosidl_typesupport_c/lidar_cluster_detection/msg/tracked_objects__type_support.cpp.o[0m
+[ 34%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lidar_cluster_detection/msg/detail/shape__type_support.c.o[0m
+[ 35%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lidar_cluster_detection/msg/detected_object__type_support.cpp.o[0m
+[ 36%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lidar_cluster_detection/msg/detail/detected_object__type_support.c.o[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_c.dir/rosidl_typesupport_c/lidar_cluster_detection/msg/predicted_path__type_support.cpp.o[0m
+[ 38%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lidar_cluster_detection/msg/detail/detected_objects__type_support.c.o[0m
+[ 39%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_c.dir/rosidl_typesupport_c/lidar_cluster_detection/msg/predicted_object__type_support.cpp.o[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lidar_cluster_detection/msg/detected_objects__type_support.cpp.o[0m
+[ 41%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_c.dir/rosidl_typesupport_c/lidar_cluster_detection/msg/predicted_objects__type_support.cpp.o[0m
+[ 41%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lidar_cluster_detection/msg/detail/detected_object_with_feature__type_support.c.o[0m
+[ 42%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lidar_cluster_detection/msg/detail/detected_objects_with_feature__type_support.c.o[0m
+[ 42%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lidar_cluster_detection/msg/detail/dds_fastrtps/shape__type_support.cpp.o[0m
+[ 42%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lidar_cluster_detection/msg/detail/predicted_objects__type_support.cpp.o[0m
+[ 43%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lidar_cluster_detection/msg/detail/tracked_object__type_support.c.o[0m
+[ 43%] [32m[1mLinking CXX shared library liblidar_cluster_detection__rosidl_typesupport_c.so[0m
+[ 44%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lidar_cluster_detection/msg/detail/tracked_objects__type_support.c.o[0m
+[ 44%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lidar_cluster_detection/msg/detail/predicted_path__type_support.c.o[0m
+[ 45%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lidar_cluster_detection/msg/detail/predicted_object__type_support.c.o[0m
+[ 45%] Built target lidar_cluster_detection__rosidl_typesupport_c
+[ 46%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lidar_cluster_detection/msg/detail/predicted_objects__type_support.c.o[0m
+[ 47%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lidar_cluster_detection/msg/detail/dds_fastrtps/detected_object__type_support.cpp.o[0m
+[ 48%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lidar_cluster_detection/msg/detail/dds_fastrtps/detected_objects__type_support.cpp.o[0m
+[ 48%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lidar_cluster_detection/msg/detected_object_with_feature__type_support.cpp.o[0m
+[ 49%] [32m[1mLinking C shared library liblidar_cluster_detection__rosidl_typesupport_introspection_c.so[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lidar_cluster_detection/msg/detected_objects_with_feature__type_support.cpp.o[0m
+[ 51%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lidar_cluster_detection/msg/detail/dds_fastrtps/detected_object_with_feature__type_support.cpp.o[0m
+[ 51%] Built target lidar_cluster_detection__rosidl_typesupport_introspection_c
+[ 51%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lidar_cluster_detection/msg/detail/dds_fastrtps/detected_objects_with_feature__type_support.cpp.o[0m
+[ 52%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lidar_cluster_detection/msg/tracked_object__type_support.cpp.o[0m
+[ 53%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lidar_cluster_detection/msg/detail/dds_fastrtps/tracked_object__type_support.cpp.o[0m
+[ 54%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lidar_cluster_detection/msg/tracked_objects__type_support.cpp.o[0m
+[ 55%] [32m[1mLinking CXX shared library liblidar_cluster_detection__rosidl_typesupport_introspection_cpp.so[0m
+[ 55%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lidar_cluster_detection/msg/predicted_path__type_support.cpp.o[0m
+[ 56%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lidar_cluster_detection/msg/predicted_object__type_support.cpp.o[0m
+[ 56%] Built target lidar_cluster_detection__rosidl_typesupport_introspection_cpp
+[ 57%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lidar_cluster_detection/msg/predicted_objects__type_support.cpp.o[0m
+[ 58%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lidar_cluster_detection/msg/detail/dds_fastrtps/tracked_objects__type_support.cpp.o[0m
+[ 59%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lidar_cluster_detection/msg/detail/dds_fastrtps/predicted_path__type_support.cpp.o[0m
+[ 60%] [32m[1mLinking CXX executable visualization_node[0m
+[ 60%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lidar_cluster_detection/msg/detail/dds_fastrtps/predicted_object__type_support.cpp.o[0m
+[ 61%] [32m[1mLinking CXX executable cluster_detection_node[0m
+[ 62%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lidar_cluster_detection/msg/detail/dds_fastrtps/predicted_objects__type_support.cpp.o[0m
+[ 62%] Built target visualization_node
+[ 63%] [32m[1mLinking CXX executable lidar_perception_node[0m
+[ 63%] Built target cluster_detection_node
+[ 64%] [32m[1mLinking CXX shared library liblidar_cluster_detection__rosidl_typesupport_cpp.so[0m
+[ 64%] Built target lidar_cluster_detection__rosidl_typesupport_cpp
+[ 64%] Built target lidar_perception_node
+[ 65%] [32m[1mLinking CXX shared library liblidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.so[0m
+[ 65%] Built target lidar_cluster_detection__rosidl_typesupport_fastrtps_cpp
+[ 65%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[35m[1mScanning dependencies of target lidar_cluster_detection__rosidl_typesupport_fastrtps_c[0m
+[ 68%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lidar_cluster_detection/msg/detail/object_classification__type_support_c.cpp.o[0m
+[ 68%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lidar_cluster_detection/msg/detail/shape__type_support_c.cpp.o[0m
+[ 68%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lidar_cluster_detection/msg/detail/detected_object__type_support_c.cpp.o[0m
+[ 68%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lidar_cluster_detection/msg/detail/detected_objects__type_support_c.cpp.o[0m
+[ 69%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lidar_cluster_detection/msg/detail/detected_object_with_feature__type_support_c.cpp.o[0m
+[ 70%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lidar_cluster_detection/msg/detail/detected_objects_with_feature__type_support_c.cpp.o[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lidar_cluster_detection/msg/detail/tracked_object__type_support_c.cpp.o[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lidar_cluster_detection/msg/detail/predicted_path__type_support_c.cpp.o[0m
+[ 72%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lidar_cluster_detection/msg/detail/predicted_object__type_support_c.cpp.o[0m
+[ 73%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lidar_cluster_detection/msg/detail/predicted_objects__type_support_c.cpp.o[0m
+[ 74%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lidar_cluster_detection/msg/detail/tracked_objects__type_support_c.cpp.o[0m
+[ 75%] [32m[1mLinking CXX shared library liblidar_cluster_detection__rosidl_typesupport_fastrtps_c.so[0m
+[ 75%] Built target lidar_cluster_detection__rosidl_typesupport_fastrtps_c
+[35m[1mScanning dependencies of target lidar_cluster_detection[0m
+[ 75%] Built target lidar_cluster_detection
+[35m[1mScanning dependencies of target lidar_cluster_detection_lib[0m
+[35m[1mScanning dependencies of target lidar_cluster_detection__py[0m
+[ 76%] [34m[1mGenerating Python code for ROS interfaces[0m
+[ 78%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection_lib.dir/src/euclidean_cluster.cpp.o[0m
+[ 78%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection_lib.dir/src/voxel_grid_based_euclidean_cluster.cpp.o[0m
+[ 79%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection_lib.dir/src/shape_estimator.cpp.o[0m
+[ 79%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection_lib.dir/src/utils.cpp.o[0m
+[ 80%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection_lib.dir/src/ground_segmentation.cpp.o[0m
+[ 81%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection_lib.dir/src/simple_tracker.cpp.o[0m
+[ 81%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection_lib.dir/src/simple_predictor.cpp.o[0m
+[ 82%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection_lib.dir/src/pointcloud_preprocessor.cpp.o[0m
+[ 82%] Built target lidar_cluster_detection__py
+[35m[1mScanning dependencies of target lidar_cluster_detection__python[0m
+[ 82%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__python.dir/rosidl_generator_py/lidar_cluster_detection/msg/_object_classification_s.c.o[0m
+[ 84%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__python.dir/rosidl_generator_py/lidar_cluster_detection/msg/_shape_s.c.o[0m
+[ 84%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__python.dir/rosidl_generator_py/lidar_cluster_detection/msg/_detected_objects_s.c.o[0m
+[ 85%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__python.dir/rosidl_generator_py/lidar_cluster_detection/msg/_detected_object_s.c.o[0m
+[ 85%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__python.dir/rosidl_generator_py/lidar_cluster_detection/msg/_detected_object_with_feature_s.c.o[0m
+[ 86%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__python.dir/rosidl_generator_py/lidar_cluster_detection/msg/_detected_objects_with_feature_s.c.o[0m
+[ 87%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__python.dir/rosidl_generator_py/lidar_cluster_detection/msg/_tracked_object_s.c.o[0m
+[ 88%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__python.dir/rosidl_generator_py/lidar_cluster_detection/msg/_tracked_objects_s.c.o[0m
+[ 88%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__python.dir/rosidl_generator_py/lidar_cluster_detection/msg/_predicted_path_s.c.o[0m
+[ 89%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__python.dir/rosidl_generator_py/lidar_cluster_detection/msg/_predicted_object_s.c.o[0m
+[ 90%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__python.dir/rosidl_generator_py/lidar_cluster_detection/msg/_predicted_objects_s.c.o[0m
+[ 91%] [32m[1mLinking C shared library rosidl_generator_py/lidar_cluster_detection/liblidar_cluster_detection__python.so[0m
+[ 91%] Built target lidar_cluster_detection__python
+[35m[1mScanning dependencies of target lidar_cluster_detection__rosidl_typesupport_fastrtps_c__pyext[0m
+[35m[1mScanning dependencies of target lidar_cluster_detection__rosidl_typesupport_introspection_c__pyext[0m
+[35m[1mScanning dependencies of target lidar_cluster_detection__rosidl_typesupport_c__pyext[0m
+[ 91%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/lidar_cluster_detection/_lidar_cluster_detection_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[ 92%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/lidar_cluster_detection/_lidar_cluster_detection_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[ 93%] [32mBuilding C object CMakeFiles/lidar_cluster_detection__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/lidar_cluster_detection/_lidar_cluster_detection_s.ep.rosidl_typesupport_c.c.o[0m
+[ 94%] [32m[1mLinking CXX shared library rosidl_generator_py/lidar_cluster_detection/lidar_cluster_detection_s__rosidl_typesupport_fastrtps_c.cpython-38-x86_64-linux-gnu.so[0m
+[ 94%] [32m[1mLinking C shared library rosidl_generator_py/lidar_cluster_detection/lidar_cluster_detection_s__rosidl_typesupport_introspection_c.cpython-38-x86_64-linux-gnu.so[0m
+[ 95%] [32m[1mLinking C shared library rosidl_generator_py/lidar_cluster_detection/lidar_cluster_detection_s__rosidl_typesupport_c.cpython-38-x86_64-linux-gnu.so[0m
+[ 95%] Built target lidar_cluster_detection__rosidl_typesupport_introspection_c__pyext
+[ 95%] Built target lidar_cluster_detection__rosidl_typesupport_c__pyext
+[ 95%] Built target lidar_cluster_detection__rosidl_typesupport_fastrtps_c__pyext
+[ 96%] [32m[1mLinking CXX shared library liblidar_cluster_detection_lib.so[0m
+[ 96%] Built target lidar_cluster_detection_lib
+[35m[1mScanning dependencies of target lidar_cluster_detection_node_core[0m
+[ 97%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection_node_core.dir/src/cluster_detection_node.cpp.o[0m
+[ 97%] [32m[1mLinking CXX shared library liblidar_cluster_detection_node_core.so[0m
+[ 97%] Built target lidar_cluster_detection_node_core
+[35m[1mScanning dependencies of target lidar_cluster_detection_perception_node_core[0m
+[ 98%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection_perception_node_core.dir/src/lidar_perception_node.cpp.o[0m
+[ 99%] [32m[1mLinking CXX shared library liblidar_cluster_detection_perception_node_core.so[0m
+[ 99%] Built target lidar_cluster_detection_perception_node_core
+[35m[1mScanning dependencies of target lidar_cluster_detection_visualization_node_core[0m
+[100%] [32mBuilding CXX object CMakeFiles/lidar_cluster_detection_visualization_node_core.dir/src/visualization_node.cpp.o[0m
+[100%] [32m[1mLinking CXX shared library liblidar_cluster_detection_visualization_node_core.so[0m
+[100%] Built target lidar_cluster_detection_visualization_node_core
+-- Install configuration: ""
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/ament_index/resource_index/rosidl_interfaces/lidar_cluster_detection
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/tracked_object.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/predicted_objects.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detected_objects_with_feature.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detected_objects.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/object_classification.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/shape.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detected_object.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/predicted_path.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/rosidl_generator_c__visibility_control.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/predicted_object.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detected_object_with_feature.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object_with_feature__functions.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_object__functions.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/shape__functions.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/shape__functions.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects_with_feature__struct.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_objects__struct.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects__functions.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/object_classification__struct.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_object__type_support.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects__type_support.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects__struct.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects_with_feature__functions.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object_with_feature__struct.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects_with_feature__functions.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/object_classification__type_support.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_object__type_support.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_path__type_support.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object__functions.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object__struct.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/object_classification__functions.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_objects__type_support.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_objects__type_support.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects_with_feature__type_support.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_path__functions.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_object__functions.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object_with_feature__functions.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects__functions.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_object__functions.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_path__functions.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/shape__struct.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_objects__struct.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/object_classification__functions.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_objects__functions.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_objects__functions.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_object__struct.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_objects__functions.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object__type_support.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_objects__functions.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object__functions.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_path__struct.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/shape__type_support.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object_with_feature__type_support.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_object__struct.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_object__functions.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/tracked_objects.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/environment/library_path.sh
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/environment/library_path.dsv
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_generator_c.so
+-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_generator_c.so" to ""
+-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection
+-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg
+-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/shape__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_objects__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/object_classification__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_object__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_objects__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_path__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object_with_feature__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_object__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects_with_feature__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_typesupport_fastrtps_c.so
+-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_typesupport_fastrtps_c.so" to ""
+-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection
+-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_object__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_objects__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/shape__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object_with_feature__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/dds_fastrtps
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_path__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/object_classification__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_objects__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects_with_feature__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_object__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.so
+-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_typesupport_fastrtps_cpp.so" to ""
+-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection
+-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg
+-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_objects__rosidl_typesupport_introspection_c.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object_with_feature__type_support.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects_with_feature__type_support.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_path__rosidl_typesupport_introspection_c.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object_with_feature__rosidl_typesupport_introspection_c.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_objects__rosidl_typesupport_introspection_c.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects__type_support.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects__rosidl_typesupport_introspection_c.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object__type_support.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_object__rosidl_typesupport_introspection_c.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_objects__type_support.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_object__rosidl_typesupport_introspection_c.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/shape__rosidl_typesupport_introspection_c.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object__rosidl_typesupport_introspection_c.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects_with_feature__rosidl_typesupport_introspection_c.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/object_classification__rosidl_typesupport_introspection_c.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/object_classification__type_support.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_object__type_support.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_object__type_support.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_path__type_support.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/shape__type_support.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_objects__type_support.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_typesupport_introspection_c.so
+-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_typesupport_c.so
+-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_typesupport_c.so" to ""
+-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection
+-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/object_classification.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detected_objects_with_feature.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detected_objects.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/tracked_objects.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/tracked_object.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/predicted_objects.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/shape.hpp
+-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_objects__struct.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object_with_feature__builder.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_objects__struct.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_object__traits.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_object__struct.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects__traits.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_object__builder.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_objects__traits.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_object__struct.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/object_classification__struct.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects_with_feature__traits.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects_with_feature__builder.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_object__traits.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects__struct.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/shape__builder.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object__struct.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_objects__builder.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects_with_feature__struct.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects__builder.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_path__builder.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object__builder.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/object_classification__builder.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_path__traits.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object__traits.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_objects__traits.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_path__struct.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object_with_feature__traits.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_objects__builder.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/object_classification__traits.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/shape__traits.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_object__builder.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/shape__struct.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object_with_feature__struct.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detected_object.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detected_object_with_feature.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/predicted_object.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/predicted_path.hpp
+-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection
+-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg
+-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_objects__type_support.cpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects_with_feature__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_object__type_support.cpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/object_classification__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object__type_support.cpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_path__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/shape__type_support.cpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_objects__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/shape__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object_with_feature__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects__type_support.cpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_object__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_objects__type_support.cpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_path__type_support.cpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_objects_with_feature__type_support.cpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_object__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/object_classification__type_support.cpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/tracked_object__type_support.cpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/detected_object_with_feature__type_support.cpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/msg/detail/predicted_objects__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_typesupport_introspection_cpp.so
+-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_typesupport_introspection_cpp.so" to ""
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_typesupport_cpp.so
+-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__rosidl_typesupport_cpp.so" to ""
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/environment/pythonpath.sh
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/environment/pythonpath.dsv
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/__init__.py
+Compiling '/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/__init__.py'...
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_predicted_object_s.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_predicted_path.py
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_tracked_object.py
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_object_classification_s.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_detected_objects.py
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_predicted_objects.py
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_detected_object_with_feature_s.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_detected_objects_with_feature_s.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_detected_object_s.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_detected_objects_with_feature.py
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_detected_object_with_feature.py
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/__init__.py
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_detected_objects_s.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_predicted_objects_s.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_shape_s.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_tracked_object_s.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_shape.py
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_predicted_path_s.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_detected_object.py
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_tracked_objects_s.c
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_tracked_objects.py
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_predicted_object.py
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/msg/_object_classification.py
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/lidar_cluster_detection_s__rosidl_typesupport_fastrtps_c.cpython-38-x86_64-linux-gnu.so
+-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/lidar_cluster_detection_s__rosidl_typesupport_fastrtps_c.cpython-38-x86_64-linux-gnu.so" to ""
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/lidar_cluster_detection_s__rosidl_typesupport_introspection_c.cpython-38-x86_64-linux-gnu.so
+-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/lidar_cluster_detection_s__rosidl_typesupport_introspection_c.cpython-38-x86_64-linux-gnu.so" to ""
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/lidar_cluster_detection_s__rosidl_typesupport_c.cpython-38-x86_64-linux-gnu.so
+-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/python3.8/site-packages/lidar_cluster_detection/lidar_cluster_detection_s__rosidl_typesupport_c.cpython-38-x86_64-linux-gnu.so" to ""
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__python.so
+-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection__python.so" to ""
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/ObjectClassification.idl
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/Shape.idl
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/DetectedObject.idl
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/DetectedObjects.idl
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/DetectedObjectWithFeature.idl
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/DetectedObjectsWithFeature.idl
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/TrackedObject.idl
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/TrackedObjects.idl
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/PredictedPath.idl
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/PredictedObject.idl
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/PredictedObjects.idl
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/ObjectClassification.msg
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/Shape.msg
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/DetectedObject.msg
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/DetectedObjects.msg
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/DetectedObjectWithFeature.msg
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/DetectedObjectsWithFeature.msg
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/TrackedObject.msg
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/TrackedObjects.msg
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/PredictedPath.msg
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/PredictedObject.msg
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/msg/PredictedObjects.msg
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/lidar_cluster_detection/cluster_detection_node
+-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/lidar_cluster_detection/cluster_detection_node" to ""
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/lidar_cluster_detection/lidar_perception_node
+-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/lidar_cluster_detection/lidar_perception_node" to ""
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/lidar_cluster_detection/visualization_node
+-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/lidar_cluster_detection/visualization_node" to ""
+-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include
+-- Up-to-date: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/ground_segmentation.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/voxel_grid_based_euclidean_cluster.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/shape_estimator.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/utils.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/pointcloud_preprocessor.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/euclidean_cluster.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/simple_predictor.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/simple_tracker.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/include/lidar_cluster_detection/euclidean_cluster_interface.hpp
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection_lib.so
+-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection_lib.so" to ""
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection_node_core.so
+-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection_node_core.so" to ""
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection_perception_node_core.so
+-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection_perception_node_core.so" to ""
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection_visualization_node_core.so
+-- Set runtime path of "/home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/lib/liblidar_cluster_detection_visualization_node_core.so" to ""
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/launch
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/launch/complete_pipeline.launch.py
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/launch/__pycache__
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/launch/__pycache__/full_perception.launch.cpython-39.pyc
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/launch/visualization.launch.py
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/launch/cluster_detection.launch.py
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/launch/full_perception.launch.py
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/config
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/config/voxel_grid_clustering.param.yaml
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/config/standard_clustering.param.yaml
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/config/full_perception_standard.param.yaml
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/config/complete_pipeline.param.yaml
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/config/full_perception_voxel_grid.param.yaml
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/rviz
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/rviz/default.rviz
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/ament_index/resource_index/package_run_dependencies/lidar_cluster_detection
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/ament_index/resource_index/parent_prefix_path/lidar_cluster_detection
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/environment/ament_prefix_path.sh
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/environment/ament_prefix_path.dsv
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/environment/path.sh
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/environment/path.dsv
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/local_setup.bash
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/local_setup.sh
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/local_setup.zsh
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/local_setup.dsv
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/package.dsv
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/ament_index/resource_index/packages/lidar_cluster_detection
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/lidar_cluster_detection__rosidl_generator_cExport.cmake
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/lidar_cluster_detection__rosidl_generator_cExport-noconfig.cmake
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/lidar_cluster_detection__rosidl_typesupport_introspection_cExport.cmake
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/lidar_cluster_detection__rosidl_typesupport_introspection_cExport-noconfig.cmake
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/lidar_cluster_detection__rosidl_typesupport_cExport.cmake
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/lidar_cluster_detection__rosidl_typesupport_cExport-noconfig.cmake
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/lidar_cluster_detection__rosidl_generator_cppExport.cmake
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/lidar_cluster_detection__rosidl_typesupport_introspection_cppExport.cmake
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/lidar_cluster_detection__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/lidar_cluster_detection__rosidl_typesupport_cppExport.cmake
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/lidar_cluster_detection__rosidl_typesupport_cppExport-noconfig.cmake
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/ament_index/resource_index/rclcpp_components/lidar_cluster_detection
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/rosidl_cmake-extras.cmake
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/ament_cmake_export_targets-extras.cmake
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/lidar_cluster_detectionConfig.cmake
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/cmake/lidar_cluster_detectionConfig-version.cmake
+-- Installing: /home/wudi/autoware_lidar_detect/install/lidar_cluster_detection/share/lidar_cluster_detection/package.xml

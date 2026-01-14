@@ -1,0 +1,25 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from lidar_cluster_detection/msg/ObjectClassification.msg
+// generated code does not contain a copyright notice
+
+
+module lidar_cluster_detection {
+  module msg {
+    module ObjectClassification_Constants {
+      const uint8 UNKNOWN = 0;
+      const uint8 CAR = 1;
+      const uint8 TRUCK = 2;
+      const uint8 BUS = 3;
+      const uint8 BICYCLE = 4;
+      const uint8 MOTORBIKE = 5;
+      const uint8 PEDESTRIAN = 6;
+    };
+    @verbatim (language="comment", text=
+      " Object classification")
+    struct ObjectClassification {
+      uint8 label;
+
+      float probability;
+    };
+  };
+};

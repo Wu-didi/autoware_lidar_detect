@@ -1,0 +1,16 @@
+{
+  "package_name": "lidar_cluster_detection",
+  "non_idl_tuples": [
+    "/home/wudi/autoware_lidar_detect/lidar_cluster_detection:msg/ObjectClassification.msg",
+    "/home/wudi/autoware_lidar_detect/lidar_cluster_detection:msg/Shape.msg",
+    "/home/wudi/autoware_lidar_detect/lidar_cluster_detection:msg/DetectedObject.msg",
+    "/home/wudi/autoware_lidar_detect/lidar_cluster_detection:msg/DetectedObjects.msg",
+    "/home/wudi/autoware_lidar_detect/lidar_cluster_detection:msg/DetectedObjectWithFeature.msg",
+    "/home/wudi/autoware_lidar_detect/lidar_cluster_detection:msg/DetectedObjectsWithFeature.msg",
+    "/home/wudi/autoware_lidar_detect/lidar_cluster_detection:msg/TrackedObject.msg",
+    "/home/wudi/autoware_lidar_detect/lidar_cluster_detection:msg/TrackedObjects.msg",
+    "/home/wudi/autoware_lidar_detect/lidar_cluster_detection:msg/PredictedPath.msg",
+    "/home/wudi/autoware_lidar_detect/lidar_cluster_detection:msg/PredictedObject.msg",
+    "/home/wudi/autoware_lidar_detect/lidar_cluster_detection:msg/PredictedObjects.msg"
+  ]
+}
